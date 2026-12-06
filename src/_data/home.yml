@@ -33,7 +33,7 @@ sections:
   - id: fun
     title: "Fun"
     cards:
-      - title: "Occypicks"
+      - title: "OccyPicks"
         desc: "A World Cup fantasy game for 23 friends, with scoring that makes minnows worth drafting. Designed, built and run solo."
         tags: ["Product Design"]
         href: portfolio-case-study-occypicks.html
