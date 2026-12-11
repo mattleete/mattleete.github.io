@@ -218,6 +218,8 @@
 (function () {
   var NS = 'http://www.w3.org/2000/svg';
   var PAD = 4, AMP = 1.1, WAVELENGTH = 14, SPEED = 0.004; // px, px, px, rad per ms
+  // Only on devices with a real pointer (matches the media query in home.css).
+  if (!window.matchMedia('(hover: hover) and (pointer: fine)').matches) return;
   var still = window.matchMedia('(prefers-reduced-motion: reduce)').matches;
 
   // Points around a rounded rectangle, every `step` px, with outward normals.

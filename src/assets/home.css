@@ -120,14 +120,11 @@
   background: radial-gradient(840px circle at var(--mx, 50%) var(--my, 50%), rgba(26, 86, 255, 0.22), rgba(120, 0, 255, 0.08) 40%, transparent 70%);
   transition: opacity 0.4s ease;
 }
-.study-row:hover::before { opacity: 1; }
 /* Dark mode: same grey tone as the dark mesh (design-system.css). */
 [data-theme="dark"] .study-row::before { filter: saturate(0.2) brightness(1.6); }
 .study-row-soon::before { display: none; }
 .mesh { transition: opacity 0.6s ease; }
-body:has(.study-row:not(.study-row-soon):hover) .mesh { opacity: 0; }
 .study-desc { transition: color 0.35s ease; }
-.study-row:hover .study-desc { color: var(--black); }
 .study-row .tag { position: relative; transition: border-color 0.2s ease, color 0.2s ease; }
 .tag-wave {
   position: absolute;
@@ -140,10 +137,18 @@ body:has(.study-row:not(.study-row-soon):hover) .mesh { opacity: 0; }
   transition: opacity 0.2s ease;
 }
 .tag-wave path { fill: none; stroke: var(--black); stroke-width: 1.25; }
-.study-row:hover .tag { border-color: transparent; color: var(--black); }
-.study-row:hover .tag-wave { opacity: 1; }
-.study-row-soon:hover .tag { border-color: var(--grey-4); color: var(--grey-2); }
 .study-row-soon .tag-wave { display: none; }
+/* Hover effects only where there is a real pointer. On phones a tap would
+   otherwise leave them stuck on, and the tag waves (added on mouseenter)
+   can make iOS swallow the first tap. home.js checks the same query. */
+@media (hover: hover) and (pointer: fine) {
+  .study-row:hover::before { opacity: 1; }
+  body:has(.study-row:not(.study-row-soon):hover) .mesh { opacity: 0; }
+  .study-row:hover .study-desc { color: var(--black); }
+  .study-row:hover .tag { border-color: transparent; color: var(--black); }
+  .study-row:hover .tag-wave { opacity: 1; }
+  .study-row-soon:hover .tag { border-color: var(--grey-4); color: var(--grey-2); }
+}
 @media (prefers-reduced-motion: reduce) {
   .study-desc, .study-row::before, .mesh { transition: none; }
 }
