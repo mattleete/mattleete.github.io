@@ -6,7 +6,7 @@ subtitle: OccyPicks, a self-initiated side project. I designed the game, the
 description: "Case study: self-initiated product, game and experience
   design for a season-long fantasy draft played by 23 friends across the 2026
   FIFA World Cup."
-breadcrumb: Fun → OccyPicks
+breadcrumb: Play → OccyPicks
 meta:
   - label: My Role
     value: Game design, product design and build

@@ -31,8 +31,8 @@ sections:
         href: portfolio-case-study-spix.html
         image: /images/spix/card.png
 
-  - id: fun
-    title: "Fun"
+  - id: play
+    title: "Play"
     layout: list
     cards:
       - title: "OccyPicks"

@@ -2,7 +2,7 @@
 title: "Reading emotion from posture with a webcam, and playing it back as music"
 subtitle: "Create Calm, my Master of Interaction Design research project at the University of Sydney. I designed and coded a browser app that estimates emotion from how a person stands and expresses it through generative music."
 description: "Case study: a machine learning web app that estimates emotional valence and arousal from body pose, and expresses them through generative music."
-breadcrumb: "Fun → Create Calm"
+breadcrumb: "Play → Create Calm"
 meta:
   - { label: "My Role", value: "Research, design\nand development" }
   - { label: "Context", value: "Master of Interaction Design\nUniversity of Sydney" }

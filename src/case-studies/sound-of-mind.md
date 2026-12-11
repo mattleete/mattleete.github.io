@@ -2,7 +2,7 @@
 title: "Turning brainwaves into a soundscape for walking meditation"
 subtitle: "Sound of Mind, my Master of Interaction Design research project at the University of Sydney. I led the research and built the system, and the work was published at MOCO '20 and TEI '21."
 description: "Case study: an EEG-modulated interactive soundscape for group walking mindfulness meditation, and a body mapping method for studying an internal experience."
-breadcrumb: "Fun → Sound of Mind"
+breadcrumb: "Play → Sound of Mind"
 meta:
   - { label: "My Role", value: "Led the research\nBuilt the system" }
   - { label: "Context", value: "Master of Interaction Design\nUniversity of Sydney" }
