@@ -155,54 +155,67 @@ footerStyle: simple
 </script>
 {%- endif %}
 <script>
-  // Click to expand: a .cs-expand button opens its image fitted to the screen.
-  // Click the image again to zoom to full size (drag or scroll to pan); click once more to fit again.
+  // Click to expand: a .cs-expand button opens its image at screen height (scroll or drag sideways to move along it).
+  // Click the image to zoom to full size (drag or scroll to move around); click again to go back.
   (function () {
     var btns = document.querySelectorAll('.cs-expand');
     if (!btns.length) return;
     var box = document.createElement('div');
     box.className = 'cs-lightbox'; box.hidden = true;
     box.setAttribute('role', 'dialog'); box.setAttribute('aria-modal', 'true');
-    box.innerHTML = '<span class="cs-lightbox-tip"></span><button class="cs-lightbox-close" type="button">Close</button><img alt="">';
+    box.innerHTML = '<span class="cs-lightbox-tip"></span><button class="cs-lightbox-close" type="button">Close</button><div class="cs-lightbox-inner"><img alt=""></div>';
     document.body.appendChild(box);
     var img = box.querySelector('img'), close = box.querySelector('.cs-lightbox-close'),
         tip = box.querySelector('.cs-lightbox-tip'), last = null, drag = null, moved = false;
-    function setTip() { tip.textContent = box.classList.contains('is-zoomed') ? 'Drag to move around. Click to fit the screen.' : 'Click the image to zoom in.'; }
-    function shut() { box.hidden = true; box.classList.remove('is-zoomed'); document.body.style.overflow = ''; if (last) last.focus(); }
-    function zoom(e) {
-      var r = img.getBoundingClientRect(), fx = (e.clientX - r.left) / r.width, fy = (e.clientY - r.top) / r.height;
-      box.classList.add('is-zoomed'); setTip();
-      box.scrollLeft = fx * img.offsetWidth - box.clientWidth / 2;
-      box.scrollTop = fy * img.offsetHeight - box.clientHeight / 2;
+    function zoomed() { return box.classList.contains('is-zoomed'); }
+    function setTip() { tip.textContent = zoomed() ? 'Drag or scroll to move around. Click to zoom out.' : 'Drag or scroll to move along. Click to zoom in.'; }
+    function fitHeight() { // screen height, never larger than the image itself
+      var h = Math.min(window.innerHeight - 88, img.naturalHeight || Infinity);
+      img.style.height = h + 'px'; img.style.width = 'auto';
     }
+    function setMode(z, cx, cy) {
+      var r = img.getBoundingClientRect(),
+          fx = cx == null ? 0.5 : (cx - r.left) / r.width, fy = cy == null ? 0.5 : (cy - r.top) / r.height;
+      box.classList.toggle('is-zoomed', z); setTip();
+      if (z) { img.style.height = img.naturalHeight + 'px'; img.style.width = img.naturalWidth + 'px'; } else fitHeight();
+      var n = img.getBoundingClientRect(), off = img.offsetLeft, offT = img.offsetTop;
+      box.scrollLeft = off + fx * n.width - (cx == null ? box.clientWidth / 2 : cx);
+      box.scrollTop = offT + fy * n.height - (cy == null ? box.clientHeight / 2 : cy);
+    }
+    function shut() { box.hidden = true; box.classList.remove('is-zoomed'); document.body.style.overflow = ''; if (last) last.focus(); }
     btns.forEach(function (b) {
       b.addEventListener('click', function () {
         var src = b.querySelector('img');
+        last = b; box.classList.remove('is-zoomed'); setTip();
+        img.onload = function () { fitHeight(); box.scrollTo(0, 0); };
         img.src = b.dataset.full || src.src; img.alt = src.alt; box.setAttribute('aria-label', src.alt);
-        last = b; box.classList.remove('is-zoomed'); setTip(); box.hidden = false;
-        document.body.style.overflow = 'hidden'; close.focus();
+        if (img.complete && img.naturalWidth) img.onload();
+        box.hidden = false; document.body.style.overflow = 'hidden'; close.focus();
       });
     });
+    window.addEventListener('resize', function () { if (!box.hidden && !zoomed()) fitHeight(); });
     close.addEventListener('click', shut);
+    // A vertical wheel moves sideways when there's nothing to scroll vertically.
+    box.addEventListener('wheel', function (e) {
+      if (box.scrollHeight <= box.clientHeight + 1 && Math.abs(e.deltaY) > Math.abs(e.deltaX)) { box.scrollLeft += e.deltaY; e.preventDefault(); }
+    }, { passive: false });
     box.addEventListener('pointerdown', function (e) {
-      if (!box.classList.contains('is-zoomed') || e.target === close) return;
+      if (e.pointerType !== 'mouse' || e.button !== 0 || e.target === close) return;
       drag = { x: e.clientX, y: e.clientY, l: box.scrollLeft, t: box.scrollTop }; moved = false;
-      box.classList.add('is-dragging');
+      box.classList.add('is-dragging'); e.preventDefault();
     });
     window.addEventListener('pointermove', function (e) {
       if (!drag) return;
       var dx = e.clientX - drag.x, dy = e.clientY - drag.y;
-      if (Math.abs(dx) + Math.abs(dy) > 4) moved = true;
+      if (Math.abs(dx) + Math.abs(dy) > 5) moved = true;
       box.scrollLeft = drag.l - dx; box.scrollTop = drag.t - dy;
     });
     window.addEventListener('pointerup', function () { drag = null; box.classList.remove('is-dragging'); });
     box.addEventListener('click', function (e) {
       if (e.target === close) return;
-      if (box.classList.contains('is-zoomed')) {
-        if (moved) { moved = false; return; }
-        box.classList.remove('is-zoomed'); setTip(); return;
-      }
-      if (e.target === img) zoom(e); else shut();
+      if (moved) { moved = false; return; }
+      if (e.target === img) setMode(!zoomed(), e.clientX, e.clientY);
+      else if (zoomed()) setMode(false); else shut();
     });
     document.addEventListener('keydown', function (e) { if (e.key === 'Escape' && !box.hidden) shut(); });
   })();

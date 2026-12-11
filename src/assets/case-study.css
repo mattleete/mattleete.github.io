@@ -829,12 +829,12 @@
 .cs-expand-wide .cs-expand-hint { bottom: auto; top: 100%; margin-top: 8px; right: 0; }
 .cs-expand-wide { margin-bottom: 36px; }
 .cs-expand img { display: block; width: 100%; height: auto; border-radius: 8px; border: 1px solid var(--grey-4); background: #fff; }
-.cs-lightbox { position: fixed; inset: 0; z-index: 1000; background: var(--bg); overflow: hidden; display: flex; align-items: center; justify-content: center; padding: 64px 24px 24px; }
+.cs-lightbox { position: fixed; inset: 0; z-index: 1000; background: var(--bg); overflow: auto; overscroll-behavior: contain; cursor: grab; }
 .cs-lightbox[hidden] { display: none; }
-.cs-lightbox img { display: block; max-width: 100%; max-height: 100%; width: auto; height: auto; cursor: zoom-in; user-select: none; -webkit-user-drag: none; }
-.cs-lightbox.is-zoomed { display: block; overflow: auto; padding: 0; cursor: grab; }
-.cs-lightbox.is-zoomed.is-dragging { cursor: grabbing; }
-.cs-lightbox.is-zoomed img { max-width: none; max-height: none; cursor: inherit; }
-.cs-lightbox-tip { position: fixed; top: 22px; left: 24px; z-index: 1001; font-size: 12px; color: var(--grey-2); }
+.cs-lightbox.is-dragging { cursor: grabbing; }
+.cs-lightbox-inner { display: flex; align-items: center; justify-content: center; box-sizing: border-box; min-width: 100%; min-height: 100%; width: max-content; padding: 64px 24px 24px; }
+.cs-lightbox img { display: block; max-width: none; width: auto; height: calc(100vh - 88px); user-select: none; -webkit-user-drag: none; cursor: zoom-in; }
+.cs-lightbox.is-zoomed img { cursor: inherit; }
+.cs-lightbox-tip { position: fixed; top: 16px; left: 16px; z-index: 1001; font-size: 12px; color: var(--grey-2); background: var(--bg); border: 1px solid var(--grey-4); border-radius: 999px; padding: 9px 14px; }
 .cs-lightbox-close { position: fixed; top: 16px; right: 16px; z-index: 1001; font: inherit; font-size: 13px; font-weight: 500; color: var(--black); background: var(--bg); border: 1px solid var(--grey-4); border-radius: 999px; padding: 8px 16px; cursor: pointer; }
 
