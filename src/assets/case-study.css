@@ -799,3 +799,12 @@
   .cs-section-body th { text-align: left; font-size: 10px; font-weight: 500; letter-spacing: 0.1em; text-transform: uppercase; color: var(--grey-3); padding: 0 24px 8px 0; border-bottom: 1px solid var(--grey-4); }
   .cs-section-body td { padding: 8px 24px 8px 0; border-bottom: 1px solid var(--grey-5); }
   .cs-section-body th:not(:first-child), .cs-section-body td:not(:first-child) { text-align: right; font-variant-numeric: tabular-nums; }
+
+/* ── Click to expand (large artefacts such as journey maps) ───────────── */
+.cs-expand { position: relative; display: block; width: 100%; padding: 0; border: 0; background: none; cursor: zoom-in; }
+.cs-expand-hint { position: absolute; right: 12px; bottom: 12px; font-size: 11px; font-weight: 500; color: var(--black); background: var(--bg); border: 1px solid var(--grey-4); border-radius: 999px; padding: 6px 12px; }
+.cs-expand:focus-visible { outline: 2px solid var(--accent); outline-offset: 4px; }
+.cs-lightbox { position: fixed; inset: 0; z-index: 1000; background: var(--bg); overflow: auto; cursor: zoom-out; }
+.cs-lightbox[hidden] { display: none; }
+.cs-lightbox img { display: block; max-width: none; width: auto; min-width: 100%; height: auto; }
+.cs-lightbox-close { position: fixed; top: 16px; right: 16px; z-index: 1001; font: inherit; font-size: 13px; font-weight: 500; color: var(--black); background: var(--bg); border: 1px solid var(--grey-4); border-radius: 999px; padding: 8px 16px; cursor: pointer; }

@@ -25,20 +25,6 @@ The fund had a significant retention problem with members who were moving furthe
 
 I led the CX team over 12 weeks, in a team of four.
 
-<div class="cs-image-full"><div class="img-ph-sm"></div></div>
-<div class="cs-image-caption">Image needed: the current-state journey with member sentiment, de-identified</div>
-
-## Approach | Making the complex surprisingly simple
-
-The fund was confident in its research, so rather than conducting more foundational member research, I ran a workshop with the fund's strategy and product teams to draw out further customer insights and map the current-state customer journey.
-
-- **Vision:** to make super surprisingly simple, with three principles: intuitive, personalised and surprising.
-- **Framework:** a template for any interaction with the fund, with a reason to engage, an action, and a return that reassured members and gave them a reason to come back.
-- **Journeys:** onboarding, reasons to stay and the job change, weighted to the job change, where members decided whether to stay.
-- **Measures:** every stage had a minimum and an ideal action, such as logging in to the app and then confirming contact details.
-
-I facilitated workshops with up to 20 of the fund's stakeholders, so their teams owned the framework after we left.
-
 <div class="cs-stages is-4x3" role="group" aria-label="The job change journey's design brief, in three stages">
 <div class="cs-stage">
 <div class="cs-stage-name">1. Reason to engage</div>
@@ -56,7 +42,21 @@ I facilitated workshops with up to 20 of the fund's stakeholders, so their teams
 <div class="cs-stage-shift is-goal"><span class="cs-stage-label">Shift to</span>"I'm confident I'm set up, and that it was the right choice."</div>
 </div>
 </div>
-<div class="cs-image-caption">The framework applied to the job change, simplified from the future state map with the fund's name removed</div>
+<div class="cs-image-caption">What members at risk were thinking at the job change, and the shift the fund needed, simplified from the future state map</div>
+
+## Approach | Making the complex surprisingly simple
+
+The fund was confident in its research, so rather than conducting more foundational member research, I ran a workshop with the fund's strategy and product teams to draw out further customer insights and map the current-state customer journey.
+
+- **Vision:** to make super surprisingly simple, with three principles: intuitive, personalised and surprising.
+- **Framework:** a template for any interaction with the fund, with a reason to engage, an action, and a return that reassured members and gave them a reason to come back.
+- **Journeys:** onboarding, reasons to stay and the job change, weighted to the job change, where members decided whether to stay.
+- **Measures:** every stage had a minimum and an ideal action, such as logging in to the app and then confirming contact details.
+
+I facilitated workshops with up to 20 of the fund's stakeholders, so their teams owned the framework after we left.
+
+<div class="cs-image-full fit"><button class="cs-expand" type="button" aria-label="Expand the journey map"><img class="cs-shot" src="/images/super-fund/hero.png" alt="The future state journey map, showing the framework's stages, member needs, sentiment and the principle behind each stage"><span class="cs-expand-hint">Click to expand</span></button></div>
+<div class="cs-image-caption">The future state journey map, de-identified. Click to see it full size.</div>
 
 ## Result | Three concepts made the roadmap, and the fund came back
 

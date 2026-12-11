@@ -152,3 +152,27 @@ footerStyle: simple
   })();
 </script>
 {%- endif %}
+<script>
+  // Click to expand: any .cs-expand button opens its image full size in a scrollable overlay.
+  (function () {
+    var btns = document.querySelectorAll('.cs-expand');
+    if (!btns.length) return;
+    var box = document.createElement('div');
+    box.className = 'cs-lightbox'; box.hidden = true;
+    box.setAttribute('role', 'dialog'); box.setAttribute('aria-modal', 'true');
+    box.innerHTML = '<button class="cs-lightbox-close" type="button">Close</button><img alt="">';
+    document.body.appendChild(box);
+    var img = box.querySelector('img'), close = box.querySelector('.cs-lightbox-close'), last = null;
+    function shut() { box.hidden = true; document.body.style.overflow = ''; if (last) last.focus(); }
+    btns.forEach(function (b) {
+      b.addEventListener('click', function () {
+        var src = b.querySelector('img');
+        img.src = b.dataset.full || src.src; img.alt = src.alt; box.setAttribute('aria-label', src.alt);
+        last = b; box.hidden = false; box.scrollTo(0, 0); document.body.style.overflow = 'hidden'; close.focus();
+      });
+    });
+    box.addEventListener('click', function (e) { if (e.target !== img || e.target === close) shut(); });
+    img.addEventListener('click', shut);
+    document.addEventListener('keydown', function (e) { if (e.key === 'Escape' && !box.hidden) shut(); });
+  })();
+</script>
