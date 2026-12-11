@@ -93,6 +93,7 @@ collections:
             widget: object
             fields:
               - { label: Title, name: title, widget: string }
+              - { label: Intro sentence, name: intro, widget: text, required: false }
               - { label: Note, name: note, widget: text }
               - label: Skill groups
                 name: cells

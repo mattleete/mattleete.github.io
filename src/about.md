@@ -11,6 +11,7 @@ hero:
     - { label: "View CV", href: "cv.html", secondary: true }
 skills:
   title: "What I do"
+  intro: "I design products and experiences for complex, regulated environments, so people can work through demanding workflows confidently and efficiently."
   note: "Design-led, with the research, strategy, and delivery skills to see work through to impact."
   cells:
     - category: "Design"

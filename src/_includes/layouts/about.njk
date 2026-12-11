@@ -30,6 +30,9 @@ stylesheets:
       <h2 class="about-section-title">{{ skills.title }}</h2>
       <p class="about-section-note">{{ skills.note }}</p>
     </div>
+    {%- if skills.intro %}
+    <p class="about-section-intro">{{ skills.intro }}</p>
+    {%- endif %}
     <div class="skills-grid">
       {%- for cell in skills.cells %}
       <div class="skill-cell">
