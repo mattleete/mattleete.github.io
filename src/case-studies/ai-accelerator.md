@@ -78,6 +78,3 @@ I pitched the trust-led design to the executive sponsors. The MVP was selected f
 The V1 problem only surfaced at the first round of testing, which was also the first time the business unit's view entered the work. If I ran this again I would push for access to them before V1 was scoped, since a few early conversations would have cost far less than a reset.
 
 The trust work confirmed something I now apply to any AI product, which is that the first question is whether people will believe the output, and the design has to answer that before it answers anything else.
-
-<div class="cs-image-full"><div class="img-ph-sm"></div></div>
-<div class="cs-image-caption">Image needed: the data confidence view, with the report colour-coded by confidence</div>
