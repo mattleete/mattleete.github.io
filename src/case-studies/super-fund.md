@@ -55,8 +55,22 @@ The fund was confident in its research, so rather than conducting more foundatio
 
 I facilitated workshops with up to 20 of the fund's stakeholders, so their teams owned the framework after we left.
 
-<div class="cs-image-full fit"><button class="cs-expand" type="button" aria-label="Expand the journey map"><img class="cs-shot" src="/images/super-fund/hero.png" alt="The future state journey map, showing the framework's stages, member needs, sentiment and the principle behind each stage"><span class="cs-expand-hint">Click to expand</span></button></div>
-<div class="cs-image-caption">The future state journey map, de-identified. Click to see it full size.</div>
+<div class="cs-fw" role="group" aria-label="The CX framework: three phases and seven steps, with what the member feels and the principle that leads at each step">
+<div class="cs-fw-phase cs-fw-p1">Reason to engage</div>
+<div class="cs-fw-phase cs-fw-p2">Action</div>
+<div class="cs-fw-phase cs-fw-p2">Return</div>
+<div class="cs-fw-step"><span class="cs-fw-num">6.1</span><span class="cs-fw-name">Personalised welcome</span><span class="cs-fw-tag"><b>Feels</b> Seen</span><span class="cs-fw-tag"><b>Leads with</b> Personalised</span></div>
+<div class="cs-fw-step"><span class="cs-fw-num">6.2</span><span class="cs-fw-name">Relevant reason to act</span><span class="cs-fw-tag"><b>Feels</b> Motivated</span><span class="cs-fw-tag"><b>Leads with</b> Personalised</span></div>
+<div class="cs-fw-step"><span class="cs-fw-num">6.3</span><span class="cs-fw-name">Set expectations</span><span class="cs-fw-tag"><b>Feels</b> Valued</span><span class="cs-fw-tag"><b>Leads with</b> Intuitive</span></div>
+<div class="cs-fw-step"><span class="cs-fw-num">7.1</span><span class="cs-fw-name">Guide through the task</span><span class="cs-fw-tag"><b>Feels</b> Confident</span><span class="cs-fw-tag"><b>Leads with</b> Intuitive</span></div>
+<div class="cs-fw-step"><span class="cs-fw-num">7.2</span><span class="cs-fw-name">Celebrate</span><span class="cs-fw-tag"><b>Feels</b> Successful</span><span class="cs-fw-tag"><b>Leads with</b> Surprising</span></div>
+<div class="cs-fw-step"><span class="cs-fw-num">8.1</span><span class="cs-fw-name">Reassure</span><span class="cs-fw-tag"><b>Feels</b> Valued</span><span class="cs-fw-tag"><b>Leads with</b> Surprising</span></div>
+<div class="cs-fw-step"><span class="cs-fw-num">8.2</span><span class="cs-fw-name">Reason to return</span><span class="cs-fw-tag"><b>Feels</b> Motivated</span><span class="cs-fw-tag"><b>Leads with</b> Personalised</span></div>
+<div class="cs-fw-brief cs-fw-p1"><p>Spark interest with a relevant reason to engage, then set expectations and show how to start.</p><div class="cs-fw-shift"><span class="cs-fw-label">Member thinks now</span>"I'm not considering engaging with super."</div><div class="cs-fw-shift is-goal"><span class="cs-fw-label">Shift to</span>"I can see the value, and I want to engage."</div></div>
+<div class="cs-fw-brief cs-fw-p2"><p>Guide the member through the priority task, then celebrate success.</p><div class="cs-fw-shift"><span class="cs-fw-label">Member thinks now</span>"This is confusing, and I don't know where to start."</div><div class="cs-fw-shift is-goal"><span class="cs-fw-label">Shift to</span>"I understand what to do, and it was easier than I expected."</div></div>
+<div class="cs-fw-brief cs-fw-p2"><p>Reassure the member, and give them a relevant reason to come back.</p><div class="cs-fw-shift"><span class="cs-fw-label">Member thinks now</span>"I'm worried I didn't do it correctly."</div><div class="cs-fw-shift is-goal"><span class="cs-fw-label">Shift to</span>"I'm confident it's correct, and my super is working for me."</div></div>
+</div>
+<div class="cs-image-caption">The full framework, redrawn from the future state journey map with the fund's name and branding removed</div>
 
 ## Result | Three concepts made the roadmap, and the fund came back
 
