@@ -72,7 +72,7 @@
 /* ─── TEXT LIST ─── */
 /* Text-only rows, one project per line (home.yml section `layout: list`).
    First explored 26 Oct 2026 (branch explore/case-studies-list).
-   Thin rules between rows instead of card borders; the arrow is the only motion. */
+   Thin rules between rows instead of card borders. */
 .study-list { border-bottom: 1px solid var(--grey-5); }
 .study-row {
   display: flex;
@@ -104,36 +104,33 @@
   max-width: 720px;
   margin-bottom: var(--space-2);
 }
-/* Hover: the text slides right and the menu bar's wave, turned upright, draws
-   down the margin it opens and keeps gently rolling. Chosen by Matt from the
-   hover trials, 11 Dec 2026. Same curve, thickness and 32px period as the
-   wave divider (wave.css). */
-.study-row { position: relative; }
+/* Hover: the text slides right and each tag's outline turns into a gentle
+   wave that keeps rolling round it. Chosen by Matt from the hover trials,
+   11 Dec 2026 (the margin wave and arrows were dropped). home.js draws the
+   wavy outline as an SVG inside the tag (.tag-wave) while the row is hovered. */
 .study-text { transition: transform 0.45s cubic-bezier(0.2, 0.7, 0.2, 1); }
 .study-desc { transition: color 0.35s ease; }
 .study-row:hover .study-text { transform: translateX(32px); }
 .study-row:hover .study-desc { color: var(--black); }
-.study-row::before {
-  content: '';
+.study-row .tag { position: relative; transition: border-color 0.2s ease, color 0.2s ease; }
+.tag-wave {
   position: absolute;
-  left: 0;
-  top: var(--space-4);
-  bottom: var(--space-4);
-  width: 12px;
-  background: var(--black);
-  -webkit-mask: url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 64 200' preserveAspectRatio='none'%3E%3Cpath d='M18,0 C18,50 46,50 46,100 C46,150 18,150 18,200' fill='none' stroke='%23000' stroke-width='36'/%3E%3C/svg%3E") 50% 0 / 100% 32px repeat-y;
-          mask: url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 64 200' preserveAspectRatio='none'%3E%3Cpath d='M18,0 C18,50 46,50 46,100 C46,150 18,150 18,200' fill='none' stroke='%23000' stroke-width='36'/%3E%3C/svg%3E") 50% 0 / 100% 32px repeat-y;
-  clip-path: inset(0 0 100% 0);
-  transition: clip-path 0.6s cubic-bezier(0.2, 0.7, 0.2, 1) 0.05s;
+  inset: -4px;
+  width: calc(100% + 8px);
+  height: calc(100% + 8px);
+  overflow: visible;
   pointer-events: none;
+  opacity: 0;
+  transition: opacity 0.2s ease;
 }
-.study-row:hover::before { clip-path: inset(0 0 0 0); animation: study-wave 1.8s linear infinite; }
-@keyframes study-wave { to { -webkit-mask-position: 50% 32px; mask-position: 50% 32px; } }
+.tag-wave path { fill: none; stroke: var(--black); stroke-width: 1.25; }
+.study-row:hover .tag { border-color: transparent; color: var(--black); }
+.study-row:hover .tag-wave { opacity: 1; }
 .study-row-soon:hover .study-text { transform: none; }
-.study-row-soon::before { display: none; }
+.study-row-soon:hover .tag { border-color: var(--grey-4); color: var(--grey-2); }
+.study-row-soon .tag-wave { display: none; }
 @media (prefers-reduced-motion: reduce) {
-  .study-text, .study-desc, .study-row::before { transition: none; }
-  .study-row:hover::before { animation: none; }
+  .study-text, .study-desc { transition: none; }
 }
 /* Not published yet: no arrow, no pointer, and a status label beside the title. */
 .study-row-soon { cursor: default; }
@@ -153,7 +150,6 @@
 
 /* ─── MOBILE ─── */
 @media (max-width: 768px) {
-  .study-row::before { top: var(--space-3); bottom: 20px; }
   .study-row { padding: var(--space-3) 0 20px; gap: var(--space-3); }
   .study-title { font-size: var(--size-h2); }
   .study-desc { font-size: var(--size-body); }

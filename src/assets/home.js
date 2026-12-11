@@ -210,3 +210,71 @@
   }
   requestAnimationFrame(frame);
 })();
+
+/* ─── Wobbly tag outlines on project-row hover ───
+   While a row is hovered, each tag's border is redrawn as a wave that rolls
+   round its outline. Amplitude is small; the phase advances each frame.
+   Styles: .tag-wave in home.css. */
+(function () {
+  var NS = 'http://www.w3.org/2000/svg';
+  var PAD = 4, AMP = 1.1, WAVELENGTH = 14, SPEED = 0.004; // px, px, px, rad per ms
+  var still = window.matchMedia('(prefers-reduced-motion: reduce)').matches;
+
+  // Points around a rounded rectangle, every `step` px, with outward normals.
+  function outline(w, h, r) {
+    var pts = [], step = 1;
+    function line(x0, y0, x1, y1, nx, ny) {
+      var len = Math.hypot(x1 - x0, y1 - y0), n = Math.max(1, Math.round(len / step));
+      for (var i = 0; i < n; i++) pts.push([x0 + (x1 - x0) * i / n, y0 + (y1 - y0) * i / n, nx, ny]);
+    }
+    function arc(cx, cy, a0) {
+      var n = Math.max(2, Math.round((Math.PI / 2) * r / step));
+      for (var i = 0; i < n; i++) {
+        var a = a0 + (Math.PI / 2) * i / n, c = Math.cos(a), s = Math.sin(a);
+        pts.push([cx + r * c, cy + r * s, c, s]);
+      }
+    }
+    line(r, 0, w - r, 0, 0, -1);           arc(w - r, r, -Math.PI / 2);
+    line(w, r, w, h - r, 1, 0);            arc(w - r, h - r, 0);
+    line(w - r, h, r, h, 0, 1);            arc(r, h - r, Math.PI / 2);
+    line(0, h - r, 0, r, -1, 0);           arc(r, r, Math.PI);
+    return pts;
+  }
+
+  function draw(tag, phase) {
+    var w = tag.offsetWidth, h = tag.offsetHeight;
+    if (!tag._wave || tag._w !== w || tag._h !== h) {
+      if (!tag._wave) {
+        var svg = document.createElementNS(NS, 'svg');
+        svg.setAttribute('class', 'tag-wave');
+        svg.setAttribute('aria-hidden', 'true');
+        svg.appendChild(document.createElementNS(NS, 'path'));
+        tag.appendChild(svg);
+        tag._wave = svg;
+      }
+      tag._wave.setAttribute('viewBox', [-PAD, -PAD, w + 2 * PAD, h + 2 * PAD].join(' '));
+      tag._pts = outline(w, h, 2);
+      // Whole number of waves round the outline so the join is seamless.
+      tag._k = 2 * Math.PI * Math.max(1, Math.round(tag._pts.length / WAVELENGTH)) / tag._pts.length;
+      tag._w = w; tag._h = h;
+    }
+    var p = tag._pts, d = '';
+    for (var i = 0; i < p.length; i++) {
+      var o = AMP * Math.sin(i * tag._k - phase);
+      d += (i ? 'L' : 'M') + (p[i][0] + p[i][2] * o).toFixed(2) + ',' + (p[i][1] + p[i][3] * o).toFixed(2);
+    }
+    tag._wave.firstChild.setAttribute('d', d + 'Z');
+  }
+
+  document.querySelectorAll('.study-row:not(.study-row-soon)').forEach(function (row) {
+    var tags = row.querySelectorAll('.tag'), raf = 0, t0 = 0;
+    function frame(t) {
+      if (!t0) t0 = t;
+      var phase = still ? 0 : (t - t0) * SPEED;
+      tags.forEach(function (tag) { draw(tag, phase); });
+      if (!still) raf = requestAnimationFrame(frame);
+    }
+    row.addEventListener('mouseenter', function () { t0 = 0; raf = requestAnimationFrame(frame); });
+    row.addEventListener('mouseleave', function () { cancelAnimationFrame(raf); });
+  });
+})();
