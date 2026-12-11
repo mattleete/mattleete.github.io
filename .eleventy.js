@@ -56,6 +56,16 @@ module.exports = function (eleventyConfig) {
   eleventyConfig.addFilter("longest", (arr, key) =>
     (arr || []).reduce((best, o) => (String(o[key] || "").length > best.length ? String(o[key]) : best), ""));
   // Hero word pairs as the [[first, second], …] JSON that home.js expects.
+  // Which top-nav item the current page belongs to: the nav href it should
+  // underline. Case studies map to the home section (Work / Play) listing them.
+  eleventyConfig.addFilter("navCurrent", (url, nav, home) => {
+    const file = String(url || "").replace(/^\//, "");
+    if ((nav || []).some((n) => n.href === file)) return file;
+    for (const sec of (home && home.sections) || []) {
+      if ((sec.cards || sec.items || []).some((i) => i.href === file)) return "index.html#" + sec.id;
+    }
+    return "";
+  });
   eleventyConfig.addFilter("pairsJson", (arr) => JSON.stringify((arr || []).map((p) => [p.first, p.second])));
 
   // Render a Markdown string from data (e.g. home.yml → about.body).

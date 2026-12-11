@@ -38,7 +38,7 @@
 
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-<link href="https://fonts.googleapis.com/css2?family=Instrument+Sans:wght@400;500;600&display=swap" rel="stylesheet">
+<link href="https://fonts.googleapis.com/css2?family=Instrument+Sans:wght@400;500;600;700&display=swap" rel="stylesheet">
 {%- for css in stylesheets %}
 <link rel="stylesheet" href="{{ css }}">
 {%- endfor %}
@@ -80,8 +80,9 @@
     <span></span><span></span><span></span>
   </button>
   <nav class="nav-links">
+    {%- set navCur = page.url | navCurrent(site.nav, home) %}
     {%- for item in site.nav %}
-    <a class="nav-link" href="{{ item.href }}">{{ item.label }}</a>
+    <a class="nav-link{{ ' is-current' if item.href == navCur }}" href="{{ item.href }}"{% if item.href == navCur %} aria-current="page"{% endif %}>{{ item.label }}</a>
     {%- endfor %}
   </nav>
 </nav>
