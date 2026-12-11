@@ -32,11 +32,18 @@ gated: false
 next: super-fund
 ---
 
-## Context | A tournament-length game for a casual group
+## Context | Fantasy football is the wrong shape for a World Cup with friends
 
-Every four years my friend group, a couple of dozen people spread across cities and time zones, looks for a way to follow the World Cup together. Fantasy formats are built for domestic leagues, where you manage a squad of individual players week to week, which is the wrong shape for a one-month tournament. Drafting national teams is simpler, but if you only count wins, whoever drafts Argentina or France runs away with it, and once your teams are knocked out you have nothing left to follow.
+Every four years my friend group, a couple of dozen people across cities and time zones, looks for a way to follow the World Cup together. Fantasy formats are built for domestic leagues, and in a draft of national teams whoever lands the favourites wins, while everyone else loses interest once their teams are out.
 
-I set four goals before designing anything, and used them to settle every decision after that. The game had to be fair, so that weak teams still gave you a real chance of winning. It had to be effortless, with no admin and no manual scoring, social, with shared live moments, and legible, so anyone could see where they stood without reading a rulebook. The constraints were fixed: 48 teams and 23 players meant about two teams each, FIFA set the calendar, and most people would only ever open it on their phone.
+I set four goals before designing anything:
+
+- **Fair:** weak teams still give you a real chance of winning.
+- **Effortless:** no admin and no manual scoring.
+- **Social:** shared live moments.
+- **Legible:** anyone can see where they stand without reading a rulebook.
+
+The constraints were fixed: 48 teams and 23 players meant about two teams each, and most people would only open it on their phone.
 
 <div class="cs-image-half-grid">
 <div class="cs-image-half"><img class="cs-phone" src="images/occypicks/m-landing.png" alt="OccyPicks on mobile, landing page"></div>
@@ -44,21 +51,27 @@ I set four goals before designing anything, and used them to settle every decisi
 </div>
 <div class="cs-image-caption">Mobile, where the game was actually played</div>
 
-## Approach | The rules came before any of the screens
+## Approach | An underdog multiplier made every team worth drafting
 
-The most important design decision was a scoring rule. I split the 48 teams into four tiers of twelve by FIFA ranking and inverted the reward, so a result from a top-tier team was multiplied by one and a result from a bottom-tier team by four. The base scoring stayed simple, three for a win, one for a draw and a bonus point for winning by two or more, and the test was whether I could say the whole game in one breath: "win three, draw one, extra for a thrashing, times how much of an underdog your team is".
+The key decision was a scoring rule. I split the 48 teams into four tiers by FIFA ranking and inverted the reward, so a bottom-tier team's points were multiplied by four. The whole game fits in one breath: "win three, draw one, extra for a thrashing, times how much of an underdog your team is".
 
-The live draft was the hardest piece of UX, with up to two dozen people picking in turn, on a timer, on any device. The detail that mattered most was a drag-to-rank preference list, so anyone who couldn't be online for their turn could still take part without holding the group up. Day to day the app lived on its leaderboard, which I kept deliberately un-sporty, minimal and near-monochrome, so it could be read at a glance in a group chat argument. Occy, a hand-drawn octopus that chases flag emoji and repaints itself in their colours, gave people a reason to open the page before kick-off.
+- **Live draft:** up to two dozen people picking in turn on a timer, with a drag-to-rank list so anyone offline could still take part.
+- **Leaderboard:** deliberately un-sporty and near-monochrome, so it could be read at a glance in a group chat argument.
+- **Occy:** a hand-drawn octopus that chases flag emoji and repaints itself in their colours, which gave people a reason to visit before kick-off.
 
-I built it in React with Supabase for sign-in, data and real-time updates, and ran it for the whole tournament.
+I built it in React and Supabase and ran it for the whole tournament.
 
 ![The OccyPicks rules screen explaining the scoring system](images/occypicks/rules.png "The rules screen, with the whole game stated in a few sentences")
 
-## Result | The multiplier balanced the game almost exactly
+## Result | The tiers finished within 3.8 points of each other
 
-23 people played through all 104 matches. After the tournament I checked whether the multiplier had done its job, and the average points per team in each tier finished within 3.8 points of each other (×1: 14.8, ×2: 13.3, ×3: 11.0, ×4: 12.0), so on average it made very little difference whether you drafted a favourite or a minnow. The winner's two teams were both knocked out by the round of 16 and they still won on 57 points, and I finished second, two points behind, after a single penalty shootout at the ×4 multiplier.
+23 people played through all 104 matches.
 
-Running it live also found problems no prototype would have. An API rate limit broke live scores, I had a penalty-shootout scoring rule subtly wrong, time zones created edge cases, and some people got stuck at onboarding. I kept designing while it ran, and when the final whistle went I added a post-season analysis view, so the tournament had an ending in the app as well as on the pitch.
+- Average points per team in each tier finished within 3.8 points of each other (×1: 14.8, ×2: 13.3, ×3: 11.0, ×4: 12.0).
+- The winner's two teams were both out by the round of 16, and they still won on 57 points.
+- I finished second, two points behind, after a single penalty shootout at ×4.
+
+Running it live found problems no prototype would have: an API rate limit broke live scores, a shootout scoring rule was subtly wrong, and some people got stuck at onboarding. I kept designing while it ran, and added a post-season analysis view so the tournament had an ending in the app.
 
 ![OccyPicks post-season analysis, with the final standings](images/occypicks/postseason-analysis.png "Post-season analysis: final standings, top teams and how each tier performed")
 

@@ -15,28 +15,29 @@ next: spix
 hero_image: /images/super-fund/hero.png
 ---
 
-## Context | High-value members were leaving
+## Context | High-value members were leaving as their careers grew
 
-The fund had a significant retention problem with members who were moving further into their careers. Many had joined through an early casual or part-time job, but had never made a deliberate choice about their super or built any connection with the brand. As their careers and balances progressed, they started to feel like they had outgrown the fund. The product itself was competitive, so the issue sat in the experience, which was inconsistent across channels and gave members very little reason to feel confident they were in the right place.
+The fund had a significant retention problem with members who were moving further into their careers. Many had joined through an early casual or part-time job, but had never made a deliberate choice about their super or built any connection with the brand. As their careers and balances progressed, they started to feel like they had outgrown the fund.
 
-The fund's existing research supported the hypothesis that a lack of engagement with the fund before a job change was directly correlated with churn. The commercial impact was significant, with members leaving right as they became more valuable.
+- The product was competitive, so the issue sat in an experience that was inconsistent across channels.
+- The fund's existing research linked a lack of engagement before a job change directly to churn.
+- Members who had logged in to the app at least once had a significantly higher retention rate.
 
-One behaviour in the fund's data stood out: app logins. Members who had logged in to the app at least once had a significantly higher retention rate, which made giving members a compelling reason to engage with the app a top priority.
-
-I led the CX team over 12 weeks, in a team of four with a partner, a project manager and another designer.
+I led the CX team over 12 weeks, in a team of four.
 
 <div class="cs-image-full"><div class="img-ph-sm"></div></div>
 <div class="cs-image-caption">Image needed: the current-state journey with member sentiment, de-identified</div>
 
 ## Approach | Making the complex surprisingly simple
 
-The fund was confident in its research, so rather than conducting more foundational member research, I ran a workshop with the fund's strategy and product teams. It drew out further customer insights and gave us the full picture of the business and product challenges and the current-state customer journey.
+The fund was confident in its research, so rather than conducting more foundational member research, I ran a workshop with the fund's strategy and product teams to draw out further customer insights and map the current-state customer journey.
 
-From there we set a vision, "to make super surprisingly simple", with three principles under it: intuitive, personalised and surprising. The framework turned that into a template for any single interaction with the fund. The reason to engage gave the member a relevant reason to act, the action guided them through the task, and the return reassured them that it had worked and gave them a reason to come back.
+- **Vision:** to make super surprisingly simple, with three principles: intuitive, personalised and surprising.
+- **Framework:** a template for any interaction with the fund, with a reason to engage, an action, and a return that reassured members and gave them a reason to come back.
+- **Journeys:** onboarding, reasons to stay and the job change, weighted to the job change, where members decided whether to stay.
+- **Measures:** every stage had a minimum and an ideal action, such as logging in to the app and then confirming contact details.
 
-We applied it to three journeys: acquiring and onboarding a member, giving them reasons to stay, and the job change, which carried the most weight because it was the moment members decided whether to stay or leave. Every stage of the future state maps had a minimum and an ideal action, so the fund could check each part of the experience against a behaviour, such as logging in to the app for the first time and then confirming their contact details.
-
-I facilitated discovery and ideation workshops with up to 20 of the fund's stakeholders, and we built the journey maps with their subject matter experts in the room, because the fund's teams needed to own the framework after we left.
+I facilitated workshops with up to 20 of the fund's stakeholders, so their teams owned the framework after we left.
 
 <div class="cs-stages" role="group" aria-label="The job change journey's design brief, in three stages">
 <div class="cs-stage">
@@ -57,13 +58,17 @@ I facilitated discovery and ideation workshops with up to 20 of the fund's stake
 </div>
 <div class="cs-image-caption">The framework applied to the job change, simplified from the future state map with the fund's name removed</div>
 
-## Result | Concepts on the roadmap, and a framework the fund kept using
+## Result | Three concepts made the roadmap, and the fund came back
 
-We ranked three concepts highest, one for each journey, and tested them in Figma with members from the at-risk segment. "Your super so far" replaced the generic first-login dashboard with a summary of what had already built up on the member's behalf. Life milestone triggers reached members at moments the fund could reasonably infer, such as starting a new job, with one short and relevant thing worth knowing about their super. "Just one thing" surfaced a single action or piece of information each time a member opened the app, so no visit felt like homework.
+We tested three concepts with members from the at-risk segment, one for each journey:
 
-Testing changed the set. One concept that had done well in our internal reviews was substantially de-prioritised, because members didn't experience the problem it solved as painful.
+- **Your super so far:** a first-login summary of what had already built up on the member's behalf.
+- **Life milestone triggers:** one relevant thing to know about their super at moments like starting a new job.
+- **Just one thing:** a single action or piece of information each time a member opened the app.
 
-The fund prioritised the chosen concepts in its product roadmap, adopted the framework as a key guide for its design work, and came back to us for further CX and UX engagements. In my opinion the most useful thing the framework did was make the inconsistency visible to the people who ran the product. Each touchpoint had been designed by different teams at different times and each one was reasonable on its own, and it was only when they were laid end to end in a journey map that the fund's teams could see what a member was actually experiencing.
+Testing also de-prioritised a concept that had done well in our internal reviews, because members didn't find the problem it solved painful.
+
+The fund prioritised the concepts in its product roadmap, adopted the framework as a key guide for its design work, and came back to us for further CX and UX engagements.
 
 <div class="cs-image-full fit"><img class="cs-shot" style="max-height:600px;width:auto;margin:0 auto;display:block" src="/images/super-fund/your-super-so-far.png" alt="A phone screen greeting Charlie, congratulating them that their super just passed $1,000, with a button to take a look"></div>
 <div class="cs-image-caption">A concept screen redrawn with dummy data and no fund branding</div>
