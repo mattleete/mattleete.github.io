@@ -1,6 +1,6 @@
 ---
 title: "Giving young super members a reason to stay"
-subtitle: "Member experience strategy, journey mapping and product concepts for an Australian super fund with around $100B in funds under management."
+subtitle: "Member experience strategy, a CX framework and journey mapping for an Australian super fund with around $100B under management, with concepts that made the product roadmap."
 description: "Case study: a member experience framework and product concepts to keep young members engaged with a large Australian super fund. Password-protected."
 breadcrumb: "Work → Super fund"
 meta:
@@ -19,21 +19,19 @@ next: spix
 hero_image: /images/super-fund/hero.png
 ---
 
-## Young members were leaving just as their balances started to matter
+## High-value members were leaving
 
-The fund had a known retention problem with its younger members. Many of them had joined through a first casual or part-time job, had never made a deliberate choice about their super, and as their careers and balances grew they started to feel they had outgrown the fund. The product itself was competitive, so the issue sat in the experience, which was inconsistent across channels and gave members very little reason to feel confident they were in the right place.
+The fund had a significant retention problem with members who were moving further into their careers. Many had joined through an early casual or part-time job, but had never made a deliberate choice about their super or built any connection with the brand. As their careers and balances progressed, they started to feel like they had outgrown the fund. The product itself was competitive, so the issue sat in the experience, which was inconsistent across channels and gave members very little reason to feel confident they were in the right place.
 
-The commercial cost was that the fund was losing members at the exact moment they were about to become its most valuable, and the loss compounds, because a member who leaves in their twenties takes decades of contributions with them.
+The fund's existing research supported the hypothesis that a lack of engagement with the fund before a job change was directly correlated with churn. The commercial impact was significant, with members leaving right as they became more valuable.
 
 ## Starting from the fund's research instead of commissioning more
 
-The fund had already invested in qualitative and quantitative member research, and we had twelve weeks. We chose to work from that body of research rather than run our own discovery, which gave us most of the engagement for strategy and design, and meant accepting that we would be working from someone else's questions.
-
-To manage that risk, we ran a workshop with the fund's strategy and product teams early on to test our synthesis against what they knew from operating the business. The output of this phase was a definition of the at-risk segment, a map of the moments where the experience was falling short, and a first set of design principles.
+The fund was confident in its research, so rather than conducting more foundational member research, I ran a workshop with the fund's strategy and product teams. It drew out further customer insights and gave us the full picture of the business and product challenges and the current-state customer journey. We mapped the experience and sentiment across the key moments that matter, and co-designed the first set of design principles.
 
 ## App logins gave the work a measurable target
 
-One finding from the fund's data shaped the rest of the engagement. Members who logged into the app churned at a markedly lower rate than those who didn't, which made app engagement one of the strongest behavioural signals of retention the fund had.
+One behaviour in the fund's data stood out: app logins. Members who had logged in to the app at least once had a significantly higher retention rate, which made giving members a compelling reason to engage with the app a top priority.
 
 I used that to anchor the concept work. A better experience is hard to hold a team to, whereas a member opening the app for the first time, and then coming back, is something the fund could measure. It also meant being deliberate about what we left out, and concepts that improved the experience without giving members a reason to open the app were ranked lower.
 
