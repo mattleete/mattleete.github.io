@@ -2,10 +2,10 @@
 title: "Giving gamers with impaired speech a voice in team chat"
 subtitle: "Founder and product designer of Spix App, an accessibility product that let gamers with impaired speech say key callouts to their team, from a design-a-thon category win to a funded accelerator place."
 description: "Case study: researching, co-designing and testing an accessibility product for gamers with impaired speech, built around a phrase wheel that played recorded or text-to-speech callouts into voice chat."
-breadcrumb: "Work → Spix App"
+breadcrumb: "Work → Spix"
 meta:
   - { label: "My Role", value: "Founder & Product Designer" }
-  - { label: "Type", value: "Accessibility startup" }
+  - { label: "Context", value: "Accessibility startup" }
   - { label: "Timeline", value: "Oct 2020 – Dec 2022" }
   - { label: "Team", value: "Founding team\nDevelopers" }
   - { label: "Deliverables", value: "Research and co-design\nFlows, IA and UI in Figma\nWorking proof of concept\nPitch deck and live demo" }

@@ -10,9 +10,9 @@ breadcrumb: Fun → OccyPicks
 meta:
   - label: My Role
     value: Game design, product design and build
-  - label: Type
+  - label: Context
     value: Self-initiated side project
-  - label: Duration
+  - label: Timeline
     value: Feb – Jul 2026
   - label: Built for
     value: 23 friends
@@ -104,7 +104,7 @@ I built the app in React with Supabase for sign-in, data and real-time updates, 
 
 I kept designing while it ran. When the final whistle went I added a post-season analysis view, with the final table, top-scoring teams, how each tier performed, the best and worst value picks and an animated race of the whole season, so the tournament had an ending in the app as well as on the pitch.
 
-![Occypicks post-season analysis, with the final standings](images/occypicks/postseason-analysis.png "Post-season analysis: final standings, top teams and how each tier performed")
+![OccyPicks post-season analysis, with the final standings](images/occypicks/postseason-analysis.png "Post-season analysis: final standings, top teams and how each tier performed")
 
 ## Fair on average, and still decided by luck
 

@@ -1,0 +1,87 @@
+/* Shared wave divider. Loaded by every layout (after the page's main
+   stylesheet), so home, case studies, About, CV and Contact all use one copy.
+   Needs --nav-height and --black, which both design-system.css and
+   case-study.css define. The scroll fill is driven by assets/theme.js. */
+
+/* ─── WAVE DIVIDER ─── */
+/* A thick wavy line that sits above the page content and hides what passes
+   beneath it. It is drawn OPAQUELY, not blended: a blended wave lets content
+   show through (inverted), which reads as the cards scrolling over the top of
+   it. The colour is var(--black), which flips with the theme, so it still
+   matches what the old inversion produced over the page background.
+   The shape comes from an SVG mask, so the colour can stay a theme token.
+   NOTE: the line's thickness lives in the mask's `stroke-width` below;
+   the knobs here control size, tiling and strength. */
+.wave-divider {
+  --wave-height: 16px;    /* band height                                */
+  --wave-period: 32px;    /* width of one full wave — smaller = tighter */
+  --wave-opacity: 1;      /* lower to let content show through again     */
+  --wave-pin-offset: var(--nav-height); /* where the wave comes to rest */
+
+  /* Pins so the wave's MIDDLE rests on the nav's bottom edge — i.e. it
+     straddles the line where the bar would end if it weren't transparent.
+     Hence the half-height offset, derived from the vars so it stays
+     correct if either the nav height or the band height changes.
+     z-index 99 puts it above all page content (which is static) and below
+     the nav's 100, giving: nav text > wave > everything else. */
+  position: sticky;
+  top: calc(var(--wave-pin-offset) - var(--wave-height) / 2);
+  z-index: 99;
+  /* Deliberately NOT transitioned. `top` is what sticky uses to decide where
+     to pin, so animating it leaves the element stuck at a stale offset if a
+     frame is missed — the wave then ignores the mobile menu entirely. The
+     menu itself appears instantly, so moving in step with it is consistent. */
+
+  /* Full-bleed: the wave and its fill span the whole viewport, escaping the
+     1440px .site-wrapper, while the nav's own contents stay on the wrapper
+     grid. Done with margins rather than left/transform because `left` on a
+     sticky element is a sticky constraint — it would pin horizontally too.
+     100vw can exceed the visible width by the scrollbar, which is why body
+     carries overflow-x: clip. */
+  width: 100vw;
+  margin-left: calc(50% - 50vw);
+  margin-right: calc(50% - 50vw);
+
+  height: var(--wave-height);
+  opacity: var(--wave-opacity);
+  pointer-events: none;
+}
+/* The wavy line itself. On its own pseudo-element so the mask that cuts the
+   wave shape doesn't also clip the fill block in ::before.
+   The path starts and ends at a wave crest, where the tangent is horizontal —
+   so each repeated tile butts up flush against the next and the join is
+   invisible. Starting mid-slope leaves visible notches. */
+.wave-divider::after {
+  content: '';
+  position: absolute;
+  inset: 0;
+  background-color: var(--black);
+  --wave-shape: url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 200 64' preserveAspectRatio='none'%3E%3Cpath d='M0,18 C50,18 50,46 100,46 C150,46 150,18 200,18' fill='none' stroke='%23000000' stroke-width='36'/%3E%3C/svg%3E");
+  -webkit-mask-image: var(--wave-shape);
+          mask-image: var(--wave-shape);
+  -webkit-mask-repeat: repeat-x;
+          mask-repeat: repeat-x;
+  -webkit-mask-position: 0 50%;
+          mask-position: 0 50%;
+  -webkit-mask-size: var(--wave-period) 100%;
+          mask-size: var(--wave-period) 100%;
+}
+/* Once the wave has pinned, everything above it fills with the same colour,
+   so the top of the page reads as one solid block with a wavy lower edge.
+   --wave-fill is driven by the scroll handler in theme.js and is 0 until the
+   wave pins, so at rest this is invisible and the wave is just a line.
+   The bottom edge sits on the band's midline: a straight edge is enough,
+   because the stroke is thick enough that its top boundary never rises above
+   that midline — so the two always meet with no gap, at crest or trough. */
+.wave-divider::before {
+  content: '';
+  position: absolute;
+  left: 0;
+  right: 0;
+  bottom: calc(var(--wave-height) / 2);
+  height: var(--wave-fill, 0px);
+  background: var(--black);   /* same opaque colour as the wave */
+}
+
+/* The CV prints; the wave is screen-only. */
+@media print { .wave-divider { display: none; } }

@@ -3,6 +3,7 @@ layout: layouts/base.njk
 stylesheets:
   - assets/design-system.css
   - assets/cv.css
+  - assets/wave.css
 ---
 <!-- CV CONTENT -->
 <div class="page">
@@ -13,6 +14,8 @@ stylesheets:
     </div>
     <a class="btn" href="{{ pdf }}" download>{{ pdf_label }}</a>
   </div>
+
+  <div class="wave-divider" aria-hidden="true"></div>
 
   {%- for section in sections %}
   <div class="cv-section">

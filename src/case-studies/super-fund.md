@@ -2,12 +2,12 @@
 title: "Giving young super members a reason to stay"
 subtitle: "Member experience strategy, journey mapping and product concepts for an Australian super fund with around $100B in funds under management."
 description: "Case study: a member experience framework and product concepts to keep young members engaged with a large Australian super fund. Password-protected."
-breadcrumb: "Work → Superannuation"
+breadcrumb: "Work → Super fund"
 meta:
   - { label: "My Role", value: "Led the CX team\nStrategy, journey mapping, concepts and facilitation" }
-  - { label: "Client", value: "Australian super fund\n~$100B funds under management" }
-  - { label: "Duration", value: "12 weeks" }
-  - { label: "Team", value: "3–4 people" }
+  - { label: "Context", value: "Australian super fund\n~$100B funds under management" }
+  - { label: "Timeline", value: "12 weeks" }
+  - { label: "Team", value: "Team of 4\nPartner, project manager, two designers" }
   - { label: "Deliverables", value: "CX framework\nCurrent and future state journey maps\nDesign concepts and Figma prototypes" }
 overview:
   challenge: "The fund was losing young members at the point their balances started to grow, which was also the point they were becoming the members it most wanted to keep."

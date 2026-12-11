@@ -2,6 +2,7 @@
 layout: layouts/base.njk
 stylesheets:
   - assets/case-study.css
+  - assets/wave.css
 footerStyle: simple
 ---
 {# Password gate: rendered after the hero (see below), not as an overlay. #}
@@ -24,6 +25,9 @@ footerStyle: simple
     </div>
   </div>
 </div>
+
+{# Same wavy line as the home page: scrolls up and becomes the nav's lower edge. #}
+<div class="wave-divider" aria-hidden="true"></div>
 
 {%- if gated %}
 {# ── Password gate ────────────────────────────────────────────────────── #}
@@ -65,8 +69,8 @@ footerStyle: simple
 
   {# ── Overview strip ───────────────────────────────────────────────── #}
   {%- if overview %}
-  <div style="border-bottom: 1px solid var(--grey-5);">
-    <div class="cs-overview" style="border:none; border-bottom:none; margin:0;">
+  <div class="cs-overview-wrap">
+    <div class="cs-overview">
       <div class="overview-cell">
         <div class="overview-cell-label">The Challenge</div>
         <div class="overview-cell-text">{{ overview.challenge }}</div>

@@ -1,7 +1,7 @@
 /* Shared behaviour for every portfolio page:
    - theme toggle (light/dark) with persistence + first-visit system preference
    - mobile hamburger nav
-   - wave divider: fills the area above it once it pins (home page only)
+   - wave divider: fills the area above it once it pins (every page)
    Include once per page: <script src="assets/theme.js"></script>
    Safe to load on pages that lack the toggle, hamburger or wave (null-guarded). */
 
