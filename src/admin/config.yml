@@ -165,7 +165,6 @@ collections:
             widget: object
             fields:
               - { label: Eyebrow, name: eyebrow, widget: string }
-              - { label: Headline, name: headline, widget: string }
               - { label: Intro, name: intro, widget: text }
           - { label: Email address, name: email, widget: string }
           - label: Channels
@@ -178,7 +177,7 @@ collections:
               - { label: Sub-line, name: sub, widget: string }
               - { label: Link, name: href, widget: string }
               - { label: Opens in new tab, name: external, widget: boolean, default: false }
-          - { label: Availability line, name: availability, widget: string }
+          - { label: Location line, name: availability, widget: string, hint: "Shown under the Email me button, with the blue dot." }
           - { label: Layout (do not change), name: layout, widget: hidden, default: layouts/contact.njk }
           - { label: URL (do not change), name: permalink, widget: hidden, default: portfolio-contact.html }
           - { label: Title, name: title, widget: hidden, default: Contact }

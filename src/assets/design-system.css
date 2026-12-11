@@ -492,6 +492,21 @@ footer {
   background: var(--black);
   color: var(--white);
 }
+/* Footer "Email me": hovering swaps the label for the address in a pill
+   that grows leftwards over the neighbouring links, so nothing shifts. */
+.footer-email { position: relative; }
+.footer-email-addr {
+  position: absolute; top: 0; right: 0; height: 100%; width: max-content;
+  display: flex; align-items: center; padding: 0 16px;
+  border-radius: 9999px; white-space: nowrap;
+  background: var(--black); color: var(--white);
+  opacity: 0; clip-path: inset(0 0 0 100% round 9999px);
+  transition: opacity 0.2s ease, clip-path 0.25s ease;
+  pointer-events: none;
+}
+.footer-email:hover .footer-email-addr,
+.footer-email:focus-visible .footer-email-addr { opacity: 1; clip-path: inset(0 0 0 0 round 9999px); }
+@media (prefers-reduced-motion: reduce) { .footer-email-addr { transition: none; } }
 .mobile-break { display: none; }
 .footer-mobile-label { display: none; }
 

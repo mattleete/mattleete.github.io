@@ -94,7 +94,7 @@
   <div class="footer-links">
     <a class="footer-link" href="{{ site.linkedin }}" target="_blank" rel="noopener">LinkedIn</a>
     <a class="footer-link" href="cv.html">CV</a>
-    <a class="footer-link" href="mailto:{{ site.email }}">{{ site.email }}</a>
+    <a class="footer-link footer-email" href="mailto:{{ site.email }}" aria-label="Email me at {{ site.email }}"><span class="footer-email-label">Email me</span><span class="footer-email-addr" aria-hidden="true">{{ site.email }}</span></a>
   </div>
 </footer>
 {%- else %}
@@ -112,7 +112,7 @@
   <div class="footer-links">
     <a class="footer-link" href="{{ site.linkedin }}" target="_blank" rel="noopener">LinkedIn</a>
     <a class="footer-link" href="cv.html">CV</a>
-    <a class="footer-link" href="mailto:{{ site.email }}">{{ site.email }}</a>
+    <a class="footer-link footer-email" href="mailto:{{ site.email }}" aria-label="Email me at {{ site.email }}"><span class="footer-email-label">Email me</span><span class="footer-email-addr" aria-hidden="true">{{ site.email }}</span></a>
   </div>
 </footer>
 {%- endif %}
