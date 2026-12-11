@@ -56,7 +56,7 @@ The fund was confident in its research, so rather than conducting more foundatio
 I facilitated workshops with up to 20 of the fund's stakeholders, so their teams owned the framework after we left.
 
 <button class="cs-expand cs-expand-wide" type="button" data-full="/images/super-fund/framework-full.webp" aria-label="Open the full framework">
-<img src="/images/super-fund/framework-overview.webp" alt="The full CX framework: the vision and principles, then three journeys (onboarding, reasons to stay and the job change), each mapped step by step with member needs, feelings, the brief, an example story and example concepts" width="2400" height="333" loading="lazy">
+<img src="/images/super-fund/framework-overview.webp" alt="The full CX framework: the vision and principles, then three journeys (onboarding, reasons to stay and the job change), each mapped step by step with member needs, feelings, the brief, an example story and example concepts" width="2400" height="397" loading="lazy">
 <span class="cs-expand-hint">Click to open</span>
 </button>
 <div class="cs-image-caption">The full framework, with the fund's name and branding removed. Click to open it, then click again to zoom in.</div>
