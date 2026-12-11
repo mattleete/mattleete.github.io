@@ -232,7 +232,9 @@
     padding-bottom: 64px;
   }
   .cs-title {
-    font-size: 72px; font-weight: 600; line-height: 100%;
+    /* Fluid: 72px at full width, easing down so mid-size windows don't wrap
+       the title to a word or two per line. Mobile sets its own 40px. */
+    font-size: clamp(48px, 5vw, 72px); font-weight: 600; line-height: 100%;
     letter-spacing: -0.04em; color: var(--black);
   }
   .cs-subtitle {
@@ -245,6 +247,12 @@
     text-transform: uppercase; color: var(--grey-3); margin-bottom: 4px;
   }
   .cs-meta-value { font-size: 13px; font-weight: 400; color: var(--black); line-height: 150%; }
+  /* Medium windows (tablets, small laptops): the 360px meta column squeezed
+     the title, so the meta moves under it as a row of short columns. */
+  @media (max-width: 1100px) {
+    .cs-hero-inner { grid-template-columns: 1fr; gap: 40px; }
+    .cs-meta-grid { display: grid; grid-template-columns: repeat(auto-fill, minmax(180px, 1fr)); gap: 20px 32px; }
+  }
 
   /* ─── HERO IMAGE ─── */
   .cs-hero-image {
