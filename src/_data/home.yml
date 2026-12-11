@@ -16,17 +16,17 @@ sections:
     layout: list   # text-only rows; remove to bring back image cards
     cards:
       - title: "Making complex simple"
-        desc: "Member experience strategy and product concepts to keep young members with a large Australian super fund."
+        desc: "Designing a superannuation experience that builds confidence, competence and engagement."
         tags: ["Product Design", "CX", "Journey Mapping"]
         href: portfolio-case-study-super-fund.html
         image: /images/super-fund/card.png
       - title: "Making unknown trustworthy"
-        desc: "Resetting an internal AI product after its first round of testing, and designing it around trust in the output."
+        desc: "Designing an internal AI product to build trust with users."
         tags: ["Product Design", "UX", "AI"]
         href: portfolio-case-study-ai-accelerator.html
         image: /images/ai-accelerator/card.png
       - title: "Making formidable fun"
-        desc: "A phrase wheel that let gamers with impaired speech make callouts in team voice chat."
+        desc: "Helping people with impaired speech get the most out of gaming with my award-winning startup, Spix App."
         tags: ["Product Design", "Accessibility", "Interaction"]
         href: portfolio-case-study-spix.html
         image: /images/spix/card.png
@@ -36,8 +36,8 @@ sections:
     layout: list
     cards:
       - title: "OccyPicks"
-        desc: "A World Cup fantasy game for 23 friends, with scoring that makes minnows worth drafting. Designed, built and run solo."
-        tags: ["Product Design"]
+        desc: "A World Cup fantasy football game for my friends."
+        tags: ["Product Design", "AI"]
         href: portfolio-case-study-occypicks.html
         image: /images/occypicks/card.png
       - title: "Sound of Mind"
@@ -45,4 +45,9 @@ sections:
         tags: ["Research", "Interaction Design"]
         href: portfolio-case-study-sound-of-mind.html
         image: /images/sound-of-mind/card.jpg
+      - title: "Create Calm"
+        desc: "An exploration into human-computer collaboration using machine learning and AI."
+        tags: ["Research", "Interaction Design", "AI"]
+        href: portfolio-case-study-create-calm.html
+        image: /images/create-calm/card.jpg
 

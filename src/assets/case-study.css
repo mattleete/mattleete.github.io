@@ -824,3 +824,9 @@
 /* ─── LINKS AND LISTS IN A MARKDOWN CASE-STUDY BODY ─── */
   .cs-section-body a { color: var(--accent); text-decoration: underline; text-underline-offset: 2px; }
   .cs-section-body ul { margin: 0; padding-left: 18px; display: grid; gap: 8px; font-size: 14px; line-height: 1.6; color: var(--grey-2); }
+
+  /* Plain Markdown tables in a case study body (first used by Create Calm). */
+  .cs-section-body table { border-collapse: collapse; max-width: 480px; font-size: 14px; color: var(--grey-2); }
+  .cs-section-body th { text-align: left; font-size: 10px; font-weight: 500; letter-spacing: 0.1em; text-transform: uppercase; color: var(--grey-3); padding: 0 24px 8px 0; border-bottom: 1px solid var(--grey-4); }
+  .cs-section-body td { padding: 8px 24px 8px 0; border-bottom: 1px solid var(--grey-5); }
+  .cs-section-body th:not(:first-child), .cs-section-body td:not(:first-child) { text-align: right; font-variant-numeric: tabular-nums; }
