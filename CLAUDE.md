@@ -42,7 +42,7 @@ Load the **`portfolio-design` skill** before creating or editing any page — it
 - Every page links `assets/design-system.css`; never hardcode colours/sizes — use its CSS variables.
 - Dark mode is first-class (`data-theme` on `<html>`, driven by `assets/theme.js`); test light AND dark.
 - Responsive is required (breakpoint `max-width: 768px`).
-- Aesthetic: minimal / editorial — monochrome + one electric-blue accent, Instrument Sans, generous whitespace. Signature mesh-gradient / aurora background + hero ring animation.
+- Aesthetic: minimal / editorial — monochrome + one electric-blue accent, Instrument Sans, generous whitespace. Signature mesh-gradient background (same in light and dark) + hero ring animation.
 - Tokens source of truth: `design-source/tokens.json`.
 
 ## Working with git (important — we had a divergence incident)

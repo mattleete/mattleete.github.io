@@ -57,7 +57,7 @@ white-space: nowrap;
 
   /* ─── PRINT ─── */
   @media print {
-nav, footer, .btn, .mesh, .aurora { display: none !important; }
+nav, footer, .btn, .mesh { display: none !important; }
 .page { padding: 40px; max-width: 100%; }
 .cv-header { padding-bottom: 24px; margin-bottom: 40px; }
 body { color: #000; background: #fff; }

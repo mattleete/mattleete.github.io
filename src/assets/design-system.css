@@ -117,7 +117,7 @@ a { color: inherit; }
 .t-micro   { font-size: var(--size-micro);   font-weight: 500; line-height: 1.5; letter-spacing: 0.10em; text-transform: uppercase; }
 
 /* ============================================================
-   SIGNATURE BACKGROUND — light mesh gradient + dark aurora
+   SIGNATURE BACKGROUND — mesh gradient (same in light and dark; Matt, 11 Dec 2026)
    ============================================================ */
 .mesh {
   position: absolute;
@@ -126,66 +126,12 @@ a { color: inherit; }
   overflow: hidden;
   pointer-events: none;
 }
-[data-theme="dark"] .mesh { display: none; }
 .blob { position: absolute; border-radius: 50%; filter: blur(90px); }
 .blob-1 { width: 1400px; height: 1400px; top: -20%; left: -15%;    background: radial-gradient(circle, rgba(26, 86, 255, 0.32) 0%, transparent 65%); }
 .blob-2 { width: 1100px; height: 1100px; top: -10%; right: -10%;   background: radial-gradient(circle, rgba(120, 0, 255, 0.22) 0%, transparent 65%); }
 .blob-3 { width: 1500px; height: 1500px; bottom: 0%; right: -15%;  background: radial-gradient(circle, rgba(0, 210, 240, 0.26) 0%, transparent 65%); }
 .blob-4 { width: 1000px; height: 1000px; bottom: -10%; left: -10%; background: radial-gradient(circle, rgba(0, 120, 255, 0.20) 0%, transparent 65%); }
 .blob-5 { width: 1600px; height: 1600px; top: 30%; left: 20%;      background: radial-gradient(circle, rgba(100, 180, 255, 0.16) 0%, transparent 65%); }
-
-.aurora {
-  /* ── Aurora tuning knobs (dark mode only) ──────────────────
-     The five levers that control how loud this background is.
-     Lower opacity/shimmer, higher blur, longer duration and
-     smaller reach all make it MORE subtle. Original values are
-     noted so it can be dialled back up.                        */
-  --aurora-opacity: 0.28;   /* was 0.5   overall strength — the main lever  */
-  --aurora-shimmer: 0.5;    /* was 1     the banded high-contrast layer     */
-  --aurora-blur: 18px;      /* was 10px  higher = softer, less defined      */
-  --aurora-duration: 90s;   /* was 60s   longer = calmer drift              */
-  --aurora-reach: 55%;      /* was 70%   how far it spreads across the page */
-
-  position: absolute;
-  inset: 0;
-  z-index: -1;
-  overflow: hidden;
-  pointer-events: none;
-  display: none;
-}
-[data-theme="dark"] .aurora { display: block; }
-.aurora-inner {
-  position: absolute;
-  inset: -10px;
-  opacity: var(--aurora-opacity);
-  will-change: transform;
-  background-image:
-    repeating-linear-gradient(100deg, #000 0%, #000 7%, transparent 10%, transparent 12%, #000 16%),
-    repeating-linear-gradient(100deg, #3b82f6 10%, #a5b4fc 15%, #93c5fd 20%, #ddd6fe 25%, #60a5fa 30%);
-  background-size: 300%, 200%;
-  background-position: 50% 50%, 50% 50%;
-  filter: blur(var(--aurora-blur));
-  mask-image: radial-gradient(ellipse at 100% 0%, black 10%, transparent var(--aurora-reach));
-  -webkit-mask-image: radial-gradient(ellipse at 100% 0%, black 10%, transparent var(--aurora-reach));
-  animation: aurora var(--aurora-duration) linear infinite;
-}
-.aurora-inner::after {
-  content: '';
-  position: absolute;
-  inset: 0;
-  background-image:
-    repeating-linear-gradient(100deg, #000 0%, #000 7%, transparent 10%, transparent 12%, #000 16%),
-    repeating-linear-gradient(100deg, #3b82f6 10%, #a5b4fc 15%, #93c5fd 20%, #ddd6fe 25%, #60a5fa 30%);
-  background-size: 200%, 100%;
-  background-attachment: fixed;
-  mix-blend-mode: difference;
-  opacity: var(--aurora-shimmer);
-  animation: aurora var(--aurora-duration) linear infinite;
-}
-@keyframes aurora {
-  from { background-position: 50% 50%, 50% 50%; }
-  to   { background-position: 350% 50%, 350% 50%; }
-}
 
 /* ─── NAV ─── */
 nav {
@@ -211,7 +157,7 @@ nav:not(.nav-links) {
      takes in the flow, so page content starts at the very top of the viewport
      and passes underneath the bar instead of beginning below it. */
   margin-bottom: calc(-1 * var(--nav-height));
-  /* The nav inverts against whatever is behind it — page, mesh/aurora, or
+  /* The nav inverts against whatever is behind it — page, mesh, or
      the wave's fill block — so it stays legible on all of them. The blend
      MUST sit on the nav itself: its z-index makes it a stacking context,
      which would isolate (and so cancel) any blending done by its children.
@@ -639,7 +585,5 @@ footer {
 
 /* Respect reduced-motion preference for the signature animations */
 @media (prefers-reduced-motion: reduce) {
-  .footer-arrows-track,
-  .aurora-inner,
-  .aurora-inner::after { animation: none; }
+  .footer-arrows-track { animation: none; }
 }

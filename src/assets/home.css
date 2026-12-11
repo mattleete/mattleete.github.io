@@ -122,9 +122,8 @@
 }
 .study-row:hover::before { opacity: 1; }
 .study-row-soon::before { display: none; }
-.mesh, .aurora { transition: opacity 0.6s ease; }
-body:has(.study-row:not(.study-row-soon):hover) .mesh,
-body:has(.study-row:not(.study-row-soon):hover) .aurora { opacity: 0; }
+.mesh { transition: opacity 0.6s ease; }
+body:has(.study-row:not(.study-row-soon):hover) .mesh { opacity: 0; }
 .study-desc { transition: color 0.35s ease; }
 .study-row:hover .study-desc { color: var(--black); }
 .study-row .tag { position: relative; transition: border-color 0.2s ease, color 0.2s ease; }
@@ -144,7 +143,7 @@ body:has(.study-row:not(.study-row-soon):hover) .aurora { opacity: 0; }
 .study-row-soon:hover .tag { border-color: var(--grey-4); color: var(--grey-2); }
 .study-row-soon .tag-wave { display: none; }
 @media (prefers-reduced-motion: reduce) {
-  .study-desc, .study-row::before, .mesh, .aurora { transition: none; }
+  .study-desc, .study-row::before, .mesh { transition: none; }
 }
 /* Not published yet: no arrow, no pointer, and a status label beside the title. */
 .study-row-soon { cursor: default; }

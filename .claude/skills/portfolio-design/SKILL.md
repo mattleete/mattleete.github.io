@@ -17,7 +17,7 @@ Single source of truth for building and editing pages on Matt Leete's portfolio.
 
 ## Aesthetic — "minimal / editorial"
 
-Monochrome greyscale + a single electric-blue accent. Instrument Sans throughout. Generous whitespace. Motion is restrained and purposeful — the signature background (light mesh gradient / dark aurora) and the hero ring are the personality; everything else stays calm.
+Monochrome greyscale + a single electric-blue accent. Instrument Sans throughout. Generous whitespace. Motion is restrained and purposeful — the signature background (mesh gradient, the same in light and dark) and the hero ring are the personality; everything else stays calm.
 
 **Do:** large confident type, lots of breathing room, thin `1px` borders in `--border-default`, sentence case in body copy, uppercase only for labels/nav/tags, subtle hover transitions (~0.2s).
 
@@ -42,7 +42,7 @@ Monochrome greyscale + a single electric-blue accent. Instrument Sans throughout
 - `.card` + `.card-image` `.card-title` `.card-desc` `.card-divider` `.card-bottom` `.card-tags` `.tag` `.card-arrow` — the work/fun cards. They share the row equally (432px each at the full 1312px width, narrower below it; never a fixed px width) and scroll sideways at 300px on mobile. Image slot is 3:2.
 - `footer` + `.footer-left` `.footer-static` `.footer-arrows-*` `.footer-links` `.footer-link` `.footer-mobile-label` — the footer.
 - `.btn` / `.btn-secondary` — pill buttons.
-- Background: `.mesh` (+ `.blob-1..5`, light) and `.aurora` (+ `.aurora-inner`, dark). Include both blocks near the top of `<body>` with `aria-hidden="true"`.
+- Background: `.mesh` (+ `.blob-1..5`), used in both themes (the dark-mode aurora was removed 11 Dec 2026). It comes from `base.njk`.
 
 ## How pages are built (Eleventy + Decap CMS — since 2026-09-18)
 
