@@ -766,6 +766,12 @@
   .cs-stage-label { display: block; font-size: 10px; font-weight: 500; letter-spacing: 0.08em; text-transform: uppercase; color: var(--grey-3); margin-bottom: 2px; }
   .cs-stage-actions { margin-top: auto; padding-top: 8px; border-top: 1px solid var(--grey-5); display: grid; gap: 4px; font-size: 12px; line-height: 1.4; color: var(--grey-2); }
   .cs-stage-actions b { font-weight: 500; color: var(--black); margin-right: 6px; }
+  /* Compact variant: each stage card a 4:3 rectangle */
+  .cs-stages.is-4x3 { padding: 16px; gap: 12px; }
+  .cs-stages.is-4x3 .cs-stage { aspect-ratio: 4 / 3; padding: 12px 14px; gap: 6px; }  /* grows taller only if the text needs it */
+  .cs-stages.is-4x3 .cs-stage-shift { font-size: 12px; line-height: 1.4; padding-left: 8px; }
+  .cs-stages.is-4x3 .cs-stage-label { font-size: 9px; margin-bottom: 1px; }
+  @media (max-width: 768px) { .cs-stages.is-4x3 .cs-stage { aspect-ratio: auto; } }
   @media (max-width: 768px) {
     .cs-stages { grid-template-columns: 1fr; padding: 16px; }
   }
@@ -812,3 +818,20 @@
   .cs-section-body th { text-align: left; font-size: 10px; font-weight: 500; letter-spacing: 0.1em; text-transform: uppercase; color: var(--grey-3); padding: 0 24px 8px 0; border-bottom: 1px solid var(--grey-4); }
   .cs-section-body td { padding: 8px 24px 8px 0; border-bottom: 1px solid var(--grey-5); }
   .cs-section-body th:not(:first-child), .cs-section-body td:not(:first-child) { text-align: right; font-variant-numeric: tabular-nums; }
+
+/* ── Click to expand (large artefacts such as journey maps) ───────────── */
+.cs-expand { position: relative; display: block; width: 100%; padding: 0; border: 0; background: none; cursor: zoom-in; }
+.cs-expand-hint { position: absolute; right: 12px; bottom: 12px; font-size: 11px; font-weight: 500; color: var(--black); background: var(--bg); border: 1px solid var(--grey-4); border-radius: 999px; padding: 6px 12px; }
+.cs-expand:focus-visible { outline: 2px solid var(--accent); outline-offset: 4px; }
+.cs-expand-wide .cs-expand-hint { bottom: auto; top: 100%; margin-top: 8px; right: 0; }
+.cs-expand-wide { margin-bottom: 36px; }
+.cs-expand img { display: block; width: 100%; height: auto; border-radius: 8px; border: 1px solid var(--grey-4); background: #fff; }
+.cs-lightbox { position: fixed; inset: 0; z-index: 1000; background: var(--bg); overflow: hidden; display: flex; align-items: center; justify-content: center; padding: 64px 24px 24px; }
+.cs-lightbox[hidden] { display: none; }
+.cs-lightbox img { display: block; max-width: 100%; max-height: 100%; width: auto; height: auto; cursor: zoom-in; user-select: none; -webkit-user-drag: none; }
+.cs-lightbox.is-zoomed { display: block; overflow: auto; padding: 0; cursor: grab; }
+.cs-lightbox.is-zoomed.is-dragging { cursor: grabbing; }
+.cs-lightbox.is-zoomed img { max-width: none; max-height: none; cursor: inherit; }
+.cs-lightbox-tip { position: fixed; top: 22px; left: 24px; z-index: 1001; font-size: 12px; color: var(--grey-2); }
+.cs-lightbox-close { position: fixed; top: 16px; right: 16px; z-index: 1001; font: inherit; font-size: 13px; font-weight: 500; color: var(--black); background: var(--bg); border: 1px solid var(--grey-4); border-radius: 999px; padding: 8px 16px; cursor: pointer; }
+

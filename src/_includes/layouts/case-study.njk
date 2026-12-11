@@ -51,7 +51,8 @@ footerStyle: simple
 {%- endif %}
 
 <div class="cs-locked"{% if gated %} hidden{% endif %}>
-{# ── Hero image ───────────────────────────────────────────────────────── #}
+{# ── Hero image (set no_hero: true to leave it out) ───────────────────── #}
+{%- if not no_hero %}
 <div class="cs-hero-image">
   {%- if hero_html %}
   {{ hero_html | safe }}
@@ -63,6 +64,7 @@ footerStyle: simple
 </div>
 {%- if hero_caption %}
 <div class="cs-image-caption" style="max-width:var(--content-width);margin:0 auto;padding:0 64px;">{{ hero_caption }}</div>
+{%- endif %}
 {%- endif %}
 
 <div class="cs-content">
@@ -152,3 +154,56 @@ footerStyle: simple
   })();
 </script>
 {%- endif %}
+<script>
+  // Click to expand: a .cs-expand button opens its image fitted to the screen.
+  // Click the image again to zoom to full size (drag or scroll to pan); click once more to fit again.
+  (function () {
+    var btns = document.querySelectorAll('.cs-expand');
+    if (!btns.length) return;
+    var box = document.createElement('div');
+    box.className = 'cs-lightbox'; box.hidden = true;
+    box.setAttribute('role', 'dialog'); box.setAttribute('aria-modal', 'true');
+    box.innerHTML = '<span class="cs-lightbox-tip"></span><button class="cs-lightbox-close" type="button">Close</button><img alt="">';
+    document.body.appendChild(box);
+    var img = box.querySelector('img'), close = box.querySelector('.cs-lightbox-close'),
+        tip = box.querySelector('.cs-lightbox-tip'), last = null, drag = null, moved = false;
+    function setTip() { tip.textContent = box.classList.contains('is-zoomed') ? 'Drag to move around. Click to fit the screen.' : 'Click the image to zoom in.'; }
+    function shut() { box.hidden = true; box.classList.remove('is-zoomed'); document.body.style.overflow = ''; if (last) last.focus(); }
+    function zoom(e) {
+      var r = img.getBoundingClientRect(), fx = (e.clientX - r.left) / r.width, fy = (e.clientY - r.top) / r.height;
+      box.classList.add('is-zoomed'); setTip();
+      box.scrollLeft = fx * img.offsetWidth - box.clientWidth / 2;
+      box.scrollTop = fy * img.offsetHeight - box.clientHeight / 2;
+    }
+    btns.forEach(function (b) {
+      b.addEventListener('click', function () {
+        var src = b.querySelector('img');
+        img.src = b.dataset.full || src.src; img.alt = src.alt; box.setAttribute('aria-label', src.alt);
+        last = b; box.classList.remove('is-zoomed'); setTip(); box.hidden = false;
+        document.body.style.overflow = 'hidden'; close.focus();
+      });
+    });
+    close.addEventListener('click', shut);
+    box.addEventListener('pointerdown', function (e) {
+      if (!box.classList.contains('is-zoomed') || e.target === close) return;
+      drag = { x: e.clientX, y: e.clientY, l: box.scrollLeft, t: box.scrollTop }; moved = false;
+      box.classList.add('is-dragging');
+    });
+    window.addEventListener('pointermove', function (e) {
+      if (!drag) return;
+      var dx = e.clientX - drag.x, dy = e.clientY - drag.y;
+      if (Math.abs(dx) + Math.abs(dy) > 4) moved = true;
+      box.scrollLeft = drag.l - dx; box.scrollTop = drag.t - dy;
+    });
+    window.addEventListener('pointerup', function () { drag = null; box.classList.remove('is-dragging'); });
+    box.addEventListener('click', function (e) {
+      if (e.target === close) return;
+      if (box.classList.contains('is-zoomed')) {
+        if (moved) { moved = false; return; }
+        box.classList.remove('is-zoomed'); setTip(); return;
+      }
+      if (e.target === img) zoom(e); else shut();
+    });
+    document.addEventListener('keydown', function (e) { if (e.key === 'Escape' && !box.hidden) shut(); });
+  })();
+</script>
