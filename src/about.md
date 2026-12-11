@@ -33,12 +33,8 @@ skills:
         - "Digital Transformation"
         - "Strategic Planning"
         - "Communication & Reporting"
-meta:
-  - { label: "Qualifications", value: "Master of Interaction Design\nBachelor of Product Design" }
-  - { label: "Based in", value: "Sydney, Australia" }
 work:
   title: "Selected work"
-  note: "Product, AI and experience design, most of it at KPMG. Client names anonymised where confidential."
   groups:
     - label: "Product & AI"
       items:
@@ -90,4 +86,12 @@ work:
           org_year: "With You With Me · 2019–2020"
           context: "Educational content for veterans retraining into tech"
           desc: "Worked with subject matter experts to design interactive educational content for veterans retraining into tech careers, and designed all elements of the learner experience."
+        - role: "UX/UI Designer"
+          org_year: "Thinkun · Internship · 2018–2019"
+          context: "Building a design system"
+          desc: "Built, refined and implemented the design system."
+        - role: "Experience Designer"
+          org_year: "Nomad VR · Internship · 2018"
+          context: "Designing virtual reality experiences"
+          desc: "Interaction design and product development for VR experiences."
 ---

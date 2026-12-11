@@ -42,21 +42,13 @@ stylesheets:
       </div>
       {%- endfor %}
     </div>
-    <div class="meta-row">
-      {%- for m in meta %}
-      <div class="meta-block">
-        <div class="meta-label">{{ m.label }}</div>
-        <div class="meta-value">{{ m.value | escape | replace("\n", "<br>") | safe }}</div>
-      </div>
-      {%- endfor %}
-    </div>
   </section>
 
   <!-- SELECTED WORK -->
   <section class="about-section">
     <div class="about-section-head">
       <h2 class="about-section-title">{{ work.title }}</h2>
-      <p class="about-section-note">{{ work.note }}</p>
+      {%- if work.note %}<p class="about-section-note">{{ work.note }}</p>{% endif %}
     </div>
     {%- for group in work.groups %}
     <div class="work-group-label">{{ group.label }}</div>

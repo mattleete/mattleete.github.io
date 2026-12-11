@@ -100,19 +100,12 @@ collections:
                 fields:
                   - { label: Category, name: category, widget: string }
                   - { label: Skills, name: items, widget: list }
-          - label: Details row
-            name: meta
-            widget: list
-            hint: "Qualifications · Based in. Use a line break for multiple values."
-            fields:
-              - { label: Label, name: label, widget: string }
-              - { label: Value, name: value, widget: text }
           - label: Selected work
             name: work
             widget: object
             fields:
               - { label: Title, name: title, widget: string }
-              - { label: Note, name: note, widget: text }
+              - { label: Note, name: note, widget: text, required: false }
               - label: Groups
                 name: groups
                 widget: list
