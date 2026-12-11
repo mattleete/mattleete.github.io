@@ -38,6 +38,10 @@ module.exports = function (eleventyConfig) {
       const m = part.match(/^<h2[^>]*>([\s\S]*?)<\/h2>([\s\S]*)$/);
       if (!m) { out += part; continue; }            // anything before the first heading
       n++;
+      // "## Context | Heading" puts a word label above the heading instead of a number
+      const lab = m[1].match(/^\s*([A-Za-z ]{2,20}?)\s*\|\s*([\s\S]+)$/);
+      const label = lab ? lab[1] : String(n).padStart(2, "0");
+      const heading = lab ? lab[2] : m[1];
       const body = m[2]
         // a paragraph that is ONLY bold text becomes a pull-quote
         .replace(/<p><strong>([\s\S]*?)<\/strong><\/p>/g,
@@ -47,7 +51,7 @@ module.exports = function (eleventyConfig) {
           (_, src, alt, cap) => `<div class="cs-image-full"><img class="cs-shot" src="${src}" alt="${alt}"></div>` +
             (cap ? `<div class="cs-image-caption">${cap}</div>` : ""))
         .replace(/<p>/g, '<p class="cs-body-text">');
-      out += `<div class="cs-section">\n<div class="cs-section-aside">\n<div class="cs-section-label">${String(n).padStart(2, "0")}</div>\n<h2 class="cs-section-heading">${m[1]}</h2>\n</div>\n<div class="cs-section-body">\n${body.trim()}\n</div>\n</div>\n`;
+      out += `<div class="cs-section">\n<div class="cs-section-aside">\n<div class="cs-section-label">${label}</div>\n<h2 class="cs-section-heading">${heading}</h2>\n</div>\n<div class="cs-section-body">\n${body.trim()}\n</div>\n</div>\n`;
     }
     return out;
   });
