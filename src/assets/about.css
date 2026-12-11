@@ -45,6 +45,8 @@ aspect-ratio: 4 / 5; background: var(--surface-subtle);
 border: 1px solid var(--border-default);
 display: flex; align-items: center; justify-content: center;
   }
+  .bio-photo { overflow: hidden; }
+  .bio-photo img { display: block; width: 100%; height: 100%; object-fit: cover; }
   .bio-photo span {
 font-size: var(--size-micro); font-weight: 500; letter-spacing: 0.12em;
 text-transform: uppercase; color: var(--text-tertiary);
