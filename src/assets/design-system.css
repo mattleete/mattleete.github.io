@@ -129,6 +129,10 @@ a { color: inherit; }
 /* Dark mode: same mesh, but very faint and mostly grey (Matt, 11 Dec 2026).
    Opacity is how loud it is; saturate() is how blue it is. */
 [data-theme="dark"] .mesh { opacity: 0.6; filter: saturate(0.2); }
+/* The cyan and pale-blue blobs sit low and read much lighter once greyed, so
+   pull them back to match the top of the page. */
+[data-theme="dark"] .blob-3 { opacity: 0.3; }
+[data-theme="dark"] .blob-5 { opacity: 0.5; }
 .blob { position: absolute; border-radius: 50%; filter: blur(90px); }
 .blob-1 { width: 1400px; height: 1400px; top: -20%; left: -15%;    background: radial-gradient(circle, rgba(26, 86, 255, 0.32) 0%, transparent 65%); }
 .blob-2 { width: 1100px; height: 1100px; top: -10%; right: -10%;   background: radial-gradient(circle, rgba(120, 0, 255, 0.22) 0%, transparent 65%); }
