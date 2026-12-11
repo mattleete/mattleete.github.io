@@ -73,7 +73,7 @@ Testing also de-prioritised a concept that had done well in our internal reviews
 
 The fund prioritised the concepts in its product roadmap, adopted the framework as a key guide for its design work, and came back to us for further CX and UX engagements.
 
-<div class="cs-image-full fit"><img class="cs-shot" style="max-height:600px;width:auto;margin:0 auto;display:block" src="/images/super-fund/your-super-so-far.png" alt="A phone screen greeting Charlie, congratulating them that their super just passed $1,000, with a button to take a look"></div>
+<div class="cs-image-full"><div class="img-ph-sm"></div></div>
 <div class="cs-image-caption">A concept screen redrawn with dummy data and no fund branding</div>
 
 ## Reflection | Simple can come from the whole experience
