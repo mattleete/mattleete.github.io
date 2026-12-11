@@ -113,7 +113,7 @@
 .study-row::before {
   content: '';
   position: absolute;
-  inset: 0 -24px;
+  inset: 0;
   z-index: 0;
   pointer-events: none;
   opacity: 0;
