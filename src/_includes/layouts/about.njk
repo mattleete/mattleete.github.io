@@ -7,13 +7,12 @@ stylesheets:
 ---
 <div class="about-wrap">
 
-  <!-- HERO -->
+  <!-- HERO: portrait left, intro right -->
   <header class="about-hero">
-    <div>
+    <div class="bio-photo"><img src="images/about/portrait.jpg" alt="Portrait of Matt Leete" width="800" height="1000"></div>
+    <div class="about-hero-text">
+      <h1 class="visually-hidden">About Matt Leete</h1>
       <div class="about-eyebrow">{{ hero.eyebrow }}</div>
-      <h1 class="about-title">{{ hero.headline }}</h1>
-    </div>
-    <div>
       <p class="about-intro">{{ hero.intro }}</p>
       <div class="about-actions">
         {%- for a in hero.actions %}
@@ -24,16 +23,6 @@ stylesheets:
   </header>
 
   <div class="wave-divider" aria-hidden="true"></div>
-
-  <!-- BIO -->
-  <section class="about-section">
-    <div class="bio-grid">
-      <div class="bio-photo"><img src="images/about/portrait.jpg" alt="Portrait of Matt Leete" width="800" height="1000" loading="lazy"></div>
-      <div>
-        {{ content | replace("<p>", '<p class="bio-para">') | safe }}
-      </div>
-    </div>
-  </section>
 
   <!-- SKILLS -->
   <section class="about-section">
@@ -86,16 +75,6 @@ stylesheets:
       {%- endfor %}
     </div>
     {%- endfor %}
-  </section>
-
-  <!-- CTA -->
-  <section class="about-cta">
-    <div class="about-cta-text">{{ cta.text }}</div>
-    <div class="about-cta-actions">
-      {%- for a in cta.actions %}
-      <a class="btn{{ ' btn-secondary' if a.secondary }}" href="{{ a.href }}">{{ a.label }}</a>
-      {%- endfor %}
-    </div>
   </section>
 
 </div><!-- /about-wrap -->

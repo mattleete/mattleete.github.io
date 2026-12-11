@@ -80,8 +80,7 @@ collections:
             widget: object
             fields:
               - { label: Eyebrow, name: eyebrow, widget: string }
-              - { label: Headline, name: headline, widget: text }
-              - { label: Intro, name: intro, widget: text }
+              - { label: Intro, name: intro, widget: text, hint: "The paragraph beside the portrait." }
               - label: Buttons
                 name: actions
                 widget: list
@@ -89,7 +88,6 @@ collections:
                   - { label: Label, name: label, widget: string }
                   - { label: Link, name: href, widget: string }
                   - { label: Secondary style, name: secondary, widget: boolean, default: false }
-          - { label: Bio, name: body, widget: markdown, hint: "The paragraphs beside the photo. **Bold** is allowed." }
           - label: What I do
             name: skills
             widget: object
@@ -105,7 +103,7 @@ collections:
           - label: Details row
             name: meta
             widget: list
-            hint: "Tools · Qualifications · Based in. Use a line break for multiple values."
+            hint: "Qualifications · Based in. Use a line break for multiple values."
             fields:
               - { label: Label, name: label, widget: string }
               - { label: Value, name: value, widget: text }
@@ -128,18 +126,6 @@ collections:
                       - { label: Organisation · year, name: org_year, widget: string }
                       - { label: Project, name: context, widget: string }
                       - { label: Description, name: desc, widget: text }
-          - label: Closing call-to-action
-            name: cta
-            widget: object
-            fields:
-              - { label: Text, name: text, widget: string }
-              - label: Buttons
-                name: actions
-                widget: list
-                fields:
-                  - { label: Label, name: label, widget: string }
-                  - { label: Link, name: href, widget: string }
-                  - { label: Secondary style, name: secondary, widget: boolean, default: false }
           - { label: Layout (do not change), name: layout, widget: hidden, default: layouts/about.njk }
           - { label: URL (do not change), name: permalink, widget: hidden, default: portfolio-about.html }
           - { label: Title, name: title, widget: hidden, default: About }

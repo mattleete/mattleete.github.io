@@ -5,11 +5,10 @@ title: "About"
 description: "Matt Leete is a human-centred product designer based in Sydney, working across design, technology, and research — from digital strategy to detailed product design."
 hero:
   eyebrow: "About"
-  headline: "I design products at the intersection of people, business, and technology."
   intro: "A human-centred designer based in Sydney, with an interdisciplinary background spanning design, technology, and research. I move fluidly across a project — from digital strategy through to detailed product design."
   actions:
-    - { label: "View CV", href: "cv.html", secondary: false }
-    - { label: "Get in touch", href: "portfolio-contact.html", secondary: true }
+    - { label: "Get in touch", href: "portfolio-contact.html", secondary: false }
+    - { label: "View CV", href: "cv.html", secondary: true }
 skills:
   title: "What I do"
   note: "Design-led, with the research, strategy, and delivery skills to see work through to impact."
@@ -35,67 +34,60 @@ skills:
         - "Strategic Planning"
         - "Communication & Reporting"
 meta:
-  - { label: "Tools", value: "Figma · Adobe Creative Suite · Medallia (certified)" }
   - { label: "Qualifications", value: "Master of Interaction Design\nBachelor of Product Design" }
   - { label: "Based in", value: "Sydney, Australia" }
 work:
   title: "Selected work"
-  note: "A mix of product and experience design, plus delivery-led engagements. Client names anonymised where confidential."
+  note: "Product, AI and experience design, most of it at KPMG. Client names anonymised where confidential."
   groups:
-    - label: "Product & experience design"
+    - label: "Product & AI"
       items:
-        - role: "Product Designer & Delivery Lead"
+        - role: "Senior Product Designer & Project Manager"
           org_year: "KPMG Australia · 2024"
-          context: "AI-driven product to enhance client-service delivery"
-          desc: "Led design and technology teams across multiple sprints to design an internal AI product. Ran user interviews and ideation sessions, developed the solution, and delivered on time and on budget."
-        - role: "Product Designer"
-          org_year: "KPMG Global · 2023"
-          context: "Mapping the global product-innovation process"
-          desc: "Interviewed senior stakeholders across the global firm and mapped the end-to-end product design, development, and innovation process — from ideation to go-to-market — surfacing opportunities to optimise how products are built."
-        - role: "CX Designer"
-          org_year: "A major superannuation fund · 2023"
-          context: "Customer experience strategy for a rebrand"
-          desc: "Planned and facilitated workshops with up to 20 stakeholders, then synthesised the findings into a future-state customer journey map and a set of actionable design concepts."
-        - role: "UX Designer"
-          org_year: "A large Australian university · 2024"
-          context: "UX review of a newly launched platform"
-          desc: "Evaluated the platform's user experience and interviewed key stakeholders, aligning independent findings with stakeholder insight to prioritise the highest-impact improvements."
-        - role: "UX Designer"
-          org_year: "NSW & VIC government · 2022"
-          context: "Digital experience strategy for public services"
-          desc: "Assessed large government digital ecosystems (50+ websites) for UX, accessibility, and compliance, then designed future-state governance models and multi-modal experience strategies aligned to government design principles."
-    - label: "Delivery & business"
-      items:
+          context: "An internal AI product, from a failed V1 to full build"
+          desc: "Ran the full design process across two sprints, from research workshops through wireframes to user testing. When testing showed the executive-directed V1 didn't solve a real user problem, we redefined its scope with the people who would use it. Early research showed users didn't trust the AI's output, so I pitched a source-tracing feature to the executive sponsors. The MVP was identified as a global priority and moved to full build, with source tracing retained."
         - role: "Senior Consultant"
-          org_year: "A major Australian bank · 2025"
-          context: "KYC remediation & compliance process design"
-          desc: "Designed a streamlined, scalable review methodology to strengthen compliance frameworks with rigorous, auditable, repeatable procedures — and delivered reports and insights to senior stakeholders to guide decision-making."
-        - role: "Project Manager"
-          org_year: "A not-for-profit · 2025"
-          context: "Marketing technology migration"
-          desc: "Led a cross-functional team of designers, product owners, and marketing and legal specialists to deliver an email-marketing platform migration that exceeded expectations — on time and under budget."
+          org_year: "KPMG business development"
+          context: "AI workflows for market research and point-of-view decks"
+          desc: "Designed and built two repeatable AI workflows, for a named client and for a whole sector, that research the market and build a three-slide CX point-of-view deck. Evidence is graded by source and causal claims are tested, and a person chooses one of three ranked arguments before the build. Cut a few days of work per client to a draft in five minutes and a client-ready version in a few hours."
+        - role: "Product Designer"
+          org_year: "KPMG Futures · 2023"
+          context: "Mapping how the firm builds products, worldwide"
+          desc: "Seconded to KPMG Futures, the team developing the firm's internal future-thinking products. Interviewed 50+ executives and product owners internationally, ran thematic analysis, and mapped the end-to-end product development process from ideation to go-to-market. Then developed early concepts for internal AI products."
+    - label: "Experience & service design"
+      items:
+        - role: "Senior Experience Designer"
+          org_year: "A major superannuation fund · 2023"
+          context: "CX framework and journey mapping for a fund with around $100B under management"
+          desc: "Led the CX team and facilitated discovery and ideation workshops with up to 20 stakeholders. Built current and future state journey maps with client SMEs, then translated the member experience vision into a CX framework, design concepts and Figma prototypes. The framework is still a key guide for the fund's design work, and chosen concepts were prioritised in its product roadmap."
+        - role: "UX / Service Designer"
+          org_year: "NSW Government · 2022"
+          context: "Digital experience review of a department cluster running 50+ websites"
+          desc: "Built an assessment framework covering UX, accessibility and compliance, and trained two junior designers to apply it. Used Google Analytics to understand current user behaviour, and led user testing on the priority sites. Scope grew from 10 sites to the full portfolio and we still delivered on time and within the original budget, with a future state proposal for each site."
+        - role: "Service Designer"
+          org_year: "Victorian Government · 2022"
+          context: "Customer experience strategy and roadmap for a state digital ecosystem"
+          desc: "Co-facilitated workshops with executive and senior stakeholders, and co-designed the guiding principles the strategy was built on. Ran persona-based asset reviews, stakeholder interviews and a heuristic review, and delivered a three-horizons implementation roadmap. The work helped shift the department from a policy-and-program focus to a human-centred one."
+        - role: "Senior UX Designer"
+          org_year: "A large Australian university · 2024"
+          context: "UX review of a newly launched Salesforce platform"
+          desc: "Audited the platform against UX best practice and WCAG, interviewed stakeholders and tested priority flows with users, then aligned both views into a prioritised list of improvements. Outcomes included a 50% reduction in the time taken to complete priority tasks and a significant increase in user satisfaction."
+        - role: "Service Designer & Project Manager"
+          org_year: "An Indigenous not-for-profit · 2025"
+          context: "Pro bono redesign of the email marketing process"
+          desc: "Gathered requirements across marketing, legal and technical stakeholders, reviewed the email process and tech stack, and tested the new workflow with the people who would use it. Cut work hours on email tasks by 50% and ongoing subscription costs by 70%, delivered on time and 10% under budget."
     - label: "Founder & earlier"
       items:
         - role: "Founder & Product Designer"
           org_year: "Spix App · 2020–2022"
-          context: "A digital product for people with impaired speech"
-          desc: "Ran extensive accessibility research — focus groups and sessions with people with impaired speech, autistic users, and children with varying needs. Designed an MVP that won 1st place in an accessible-design contest and secured $70,000 in follow-on funding."
+          context: "An accessibility product for videogamers with impaired speech"
+          desc: "Ran research, testing and co-design workshops with people with impaired speech, autistic people and children with a range of access needs. Designed the flows, information architecture and UI in Figma against WCAG. Won 1st place and $10,000 in the Remarkable accessible design contest, and a place in a product accelerator with $70,000 in funding."
         - role: "Design Researcher & Studio Mentor"
           org_year: "University of Sydney Design Lab · 2020–2022"
           context: "Researching and teaching interaction design"
-          desc: "Researched multimodal interaction design, with findings published and presented at multiple international conferences, and mentored product-design graduation studios."
-        - role: "Digital Designer"
+          desc: "Researched multimodal interaction design and co-authored two peer-reviewed papers, published at MOCO and TEI; presented the work at MOCO. Tutored in the product design graduation studio, and was selected to lead the design of its core tutorial content."
+        - role: "Experience Designer"
           org_year: "With You With Me · 2019–2020"
           context: "Educational content for veterans retraining into tech"
-          desc: "Collaborated with educators to develop engaging, interactive learning resources tailored to armed-forces veterans transitioning into technology careers."
-cta:
-  text: "Interested in working together?"
-  actions:
-    - { label: "Get in touch", href: "portfolio-contact.html", secondary: false }
-    - { label: "View work", href: "index.html#work", secondary: true }
+          desc: "Worked with subject matter experts to design interactive educational content for veterans retraining into tech careers, and designed all elements of the learner experience."
 ---
-I'm a **human-centred designer dedicated to creating meaningful, impactful experiences** that redefine how people engage with products and services.
-
-My work spans the full arc of a product — facilitating research and workshops, shaping strategy, and designing the interactions and interfaces that bring it to life. I care as much about **why** something should be built as I do about the craft of building it well.
-
-Working as a consultant across banking, government, superannuation, and education has taught me to design within real constraints — commercial goals, compliance, and delivery timelines — without losing sight of the people on the other side of the screen.
