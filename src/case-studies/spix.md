@@ -52,9 +52,28 @@ Around the wheel, I mapped the key screens of the product. Loadouts let a player
 </div>
 <div class="cs-image-caption">The key screens and what each needed, redrawn from my original screen map</div>
 
-## Reflection | To write with you
+## Reflection | The cost of the full build ended it
 
-⟦NEEDS YOU⟧ The current page has no reflection, and facts.md has no confirmed answer to why Spix wound down in December 2022 or what you would do differently, so I haven't written one. Two or three sentences from you on either would fill this section.
+Spix wound down because of the cost to develop the full version of the product. At the time I did not understand how challenging some of the core technical components would be to implement, which required significant work at the operating system level, and I didn't have the money to fund the development.
 
-<div class="cs-image-full"><div class="img-ph-sm"></div></div>
-<div class="cs-image-caption">Image needed: depends on the reflection</div>
+The key takeaway for me was to consult frequently with technical teams to ensure the feasibility and viability of the product.
+
+<div class="cs-flow" role="group" aria-label="How a player set up and used the phrase wheel">
+<div class="cs-flow-lane">
+<div class="cs-flow-label">Before a game</div>
+<ol class="cs-flow-steps">
+<li>Record a phrase, or type it for text-to-speech</li>
+<li>Choose a voice for typed phrases</li>
+<li>Place each phrase on the wheel</li>
+</ol>
+</div>
+<div class="cs-flow-lane">
+<div class="cs-flow-label">In a game</div>
+<ol class="cs-flow-steps is-reset">
+<li>Hold the wheel key</li>
+<li>Move the mouse towards the phrase</li>
+<li class="is-outcome">Release, and the team hears it in voice chat</li>
+</ol>
+</div>
+</div>
+<div class="cs-image-caption">How a player set up and used the phrase wheel</div>

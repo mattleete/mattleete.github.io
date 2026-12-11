@@ -28,11 +28,11 @@ I led the CX team over 12 weeks, in a team of four with a partner, a project man
 <div class="cs-image-full"><div class="img-ph-sm"></div></div>
 <div class="cs-image-caption">Image needed: the current-state journey with member sentiment, de-identified</div>
 
-## Approach | A framework the fund's teams built with us
+## Approach | Making the complex surprisingly simple
 
 The fund was confident in its research, so rather than conducting more foundational member research, I ran a workshop with the fund's strategy and product teams. It drew out further customer insights and gave us the full picture of the business and product challenges and the current-state customer journey.
 
-From there we set a vision, "to make the complex surprisingly simple", with three principles under it: intuitive, personalised and surprising. The framework turned that into a template for any single interaction with the fund. The reason to engage gave the member a relevant reason to act, the action guided them through the task, and the return reassured them that it had worked and gave them a reason to come back.
+From there we set a vision, "to make super surprisingly simple", with three principles under it: intuitive, personalised and surprising. The framework turned that into a template for any single interaction with the fund. The reason to engage gave the member a relevant reason to act, the action guided them through the task, and the return reassured them that it had worked and gave them a reason to come back.
 
 We applied it to three journeys: acquiring and onboarding a member, giving them reasons to stay, and the job change, which carried the most weight because it was the moment members decided whether to stay or leave. Every stage of the future state maps had a minimum and an ideal action, so the fund could check each part of the experience against a behaviour, such as logging in to the app for the first time and then confirming their contact details.
 
