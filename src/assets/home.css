@@ -117,7 +117,7 @@
   z-index: 0;
   pointer-events: none;
   opacity: 0;
-  background: radial-gradient(420px circle at var(--mx, 50%) var(--my, 50%), rgba(26, 86, 255, 0.22), rgba(120, 0, 255, 0.08) 40%, transparent 70%);
+  background: radial-gradient(840px circle at var(--mx, 50%) var(--my, 50%), rgba(26, 86, 255, 0.22), rgba(120, 0, 255, 0.08) 40%, transparent 70%);
   transition: opacity 0.4s ease;
 }
 .study-row:hover::before { opacity: 1; }
