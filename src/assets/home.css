@@ -105,9 +105,19 @@
   margin-bottom: var(--space-2);
 }
 .study-arrow { font-size: var(--size-h2); }
+/* Hover: the text slides right, the description darkens and the arrow
+   nudges. Chosen by Matt from five trial concepts, 11 Dec 2026. */
+.study-text { transition: transform 0.45s cubic-bezier(0.2, 0.7, 0.2, 1); }
+.study-desc { transition: color 0.35s ease; }
+.study-row:hover .study-text { transform: translateX(var(--space-3)); }
+.study-row:hover .study-desc { color: var(--black); }
 .study-row:hover .card-arrow {
   color: var(--black);
   transform: translateX(4px);
+}
+.study-row-soon:hover .study-text { transform: none; }
+@media (prefers-reduced-motion: reduce) {
+  .study-text, .study-desc { transition: none; }
 }
 /* Not published yet: no arrow, no pointer, and a status label beside the title. */
 .study-row-soon { cursor: default; }
