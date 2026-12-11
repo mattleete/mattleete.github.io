@@ -227,6 +227,7 @@ collections:
             hint: "Work · Fun. Each holds a row of cards."
             fields:
               - { label: Anchor id, name: id, widget: string, hint: "Used in links, e.g. index.html#work" }
+              - { label: Layout, name: layout, widget: select, required: false, options: [{ label: "Image cards", value: "" }, { label: "Text list, one per line", value: "list" }] }
               - { label: Title, name: title, widget: string }
               - label: Cards
                 name: cards
