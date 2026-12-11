@@ -804,29 +804,15 @@
 .cs-expand { position: relative; display: block; width: 100%; padding: 0; border: 0; background: none; cursor: zoom-in; }
 .cs-expand-hint { position: absolute; right: 12px; bottom: 12px; font-size: 11px; font-weight: 500; color: var(--black); background: var(--bg); border: 1px solid var(--grey-4); border-radius: 999px; padding: 6px 12px; }
 .cs-expand:focus-visible { outline: 2px solid var(--accent); outline-offset: 4px; }
-.cs-lightbox { position: fixed; inset: 0; z-index: 1000; background: var(--bg); overflow: auto; cursor: zoom-out; }
+.cs-expand-wide .cs-expand-hint { bottom: auto; top: 100%; margin-top: 8px; right: 0; }
+.cs-expand-wide { margin-bottom: 36px; }
+.cs-expand img { display: block; width: 100%; height: auto; border-radius: 8px; border: 1px solid var(--grey-4); background: #fff; }
+.cs-lightbox { position: fixed; inset: 0; z-index: 1000; background: var(--bg); overflow: hidden; display: flex; align-items: center; justify-content: center; padding: 64px 24px 24px; }
 .cs-lightbox[hidden] { display: none; }
-.cs-lightbox img { display: block; max-width: none; width: auto; min-width: 100%; height: auto; }
+.cs-lightbox img { display: block; max-width: 100%; max-height: 100%; width: auto; height: auto; cursor: zoom-in; user-select: none; -webkit-user-drag: none; }
+.cs-lightbox.is-zoomed { display: block; overflow: auto; padding: 0; cursor: grab; }
+.cs-lightbox.is-zoomed.is-dragging { cursor: grabbing; }
+.cs-lightbox.is-zoomed img { max-width: none; max-height: none; cursor: inherit; }
+.cs-lightbox-tip { position: fixed; top: 22px; left: 24px; z-index: 1001; font-size: 12px; color: var(--grey-2); }
 .cs-lightbox-close { position: fixed; top: 16px; right: 16px; z-index: 1001; font: inherit; font-size: 13px; font-weight: 500; color: var(--black); background: var(--bg); border: 1px solid var(--grey-4); border-radius: 999px; padding: 8px 16px; cursor: pointer; }
 
-/* ── Framework diagram (super fund): 3 phases, 7 steps ────────────────── */
-.cs-fw { background: var(--grey-6); padding: 20px; display: grid; grid-template-columns: repeat(7, minmax(0, 1fr)); gap: 6px; font-size: 12px; line-height: 1.4; color: var(--grey-2); }
-.cs-fw-phase { font-size: 11px; font-weight: 600; letter-spacing: 0.08em; text-transform: uppercase; color: var(--black); padding: 8px 10px; border-top: 2px solid var(--accent); background: var(--bg); }
-.cs-fw-step { background: var(--bg); border: 1px solid var(--grey-5); border-radius: 6px; padding: 10px; display: flex; flex-direction: column; gap: 6px; }
-.cs-fw-num { font-size: 10px; font-weight: 500; color: var(--grey-3); }
-.cs-fw-name { font-weight: 600; color: var(--black); }
-.cs-fw-tag { font-size: 10px; color: var(--grey-3); }
-.cs-fw-tag b { font-weight: 500; color: var(--grey-2); }
-.cs-fw-brief { background: var(--bg); border: 1px solid var(--grey-5); border-radius: 6px; padding: 10px 12px; display: flex; flex-direction: column; gap: 8px; }
-.cs-fw-brief p { margin: 0; font-size: 12px; line-height: 1.45; color: var(--grey-2); }
-.cs-fw-shift { padding-left: 8px; border-left: 2px solid var(--grey-4); }
-.cs-fw-shift.is-goal { border-left-color: var(--accent); color: var(--black); }
-.cs-fw-label { display: block; font-size: 9px; font-weight: 500; letter-spacing: 0.08em; text-transform: uppercase; color: var(--grey-3); margin-bottom: 2px; }
-.cs-fw-p1 { grid-column: span 3; } .cs-fw-p2 { grid-column: span 2; }
-@container (max-width: 640px) {
-  .cs-fw { grid-template-columns: minmax(0, 1fr); } .cs-fw-p1, .cs-fw-p2 { grid-column: auto; }
-  /* stacked: each phase, then its steps, then its brief */
-  .cs-fw > :nth-child(1) { order: 1; } .cs-fw > :nth-child(2) { order: 10; } .cs-fw > :nth-child(3) { order: 20; } .cs-fw > :nth-child(4) { order: 2; } .cs-fw > :nth-child(5) { order: 3; } .cs-fw > :nth-child(6) { order: 4; } .cs-fw > :nth-child(7) { order: 11; } .cs-fw > :nth-child(8) { order: 12; } .cs-fw > :nth-child(9) { order: 21; } .cs-fw > :nth-child(10) { order: 22; } .cs-fw > :nth-child(11) { order: 5; } .cs-fw > :nth-child(12) { order: 13; } .cs-fw > :nth-child(13) { order: 23; }
-  .cs-fw-phase:not(:first-child) { margin-top: 12px; }
-}
-.cs-section-body:has(.cs-fw) { container-type: inline-size; }
