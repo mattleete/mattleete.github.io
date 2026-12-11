@@ -276,5 +276,11 @@
     }
     row.addEventListener('mouseenter', function () { t0 = 0; raf = requestAnimationFrame(frame); });
     row.addEventListener('mouseleave', function () { cancelAnimationFrame(raf); });
+    // Spotlight position for .study-row::before (which overhangs by 24px).
+    row.addEventListener('mousemove', function (e) {
+      var k = row.getBoundingClientRect();
+      row.style.setProperty('--mx', (e.clientX - k.left + 24) + 'px');
+      row.style.setProperty('--my', (e.clientY - k.top) + 'px');
+    });
   });
 })();
