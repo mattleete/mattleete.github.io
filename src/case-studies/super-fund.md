@@ -39,7 +39,7 @@ The fund was confident in its research, so rather than conducting more foundatio
 
 I facilitated workshops with up to 20 of the fund's stakeholders, so their teams owned the framework after we left.
 
-<div class="cs-stages" role="group" aria-label="The job change journey's design brief, in three stages">
+<div class="cs-stages is-4x3" role="group" aria-label="The job change journey's design brief, in three stages">
 <div class="cs-stage">
 <div class="cs-stage-name">1. Reason to engage</div>
 <div class="cs-stage-shift"><span class="cs-stage-label">Member thinks now</span>"I don't know who my super provider is, and I have no reason to take it with me."</div>
