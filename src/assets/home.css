@@ -104,20 +104,36 @@
   max-width: 720px;
   margin-bottom: var(--space-2);
 }
-.study-arrow { font-size: var(--size-h2); }
-/* Hover: the text slides right, the description darkens and the arrow
-   nudges. Chosen by Matt from five trial concepts, 11 Dec 2026. */
+/* Hover: the text slides right and the menu bar's wave, turned upright, draws
+   down the margin it opens and keeps gently rolling. Chosen by Matt from the
+   hover trials, 11 Dec 2026. Same curve, thickness and 32px period as the
+   wave divider (wave.css). */
+.study-row { position: relative; }
 .study-text { transition: transform 0.45s cubic-bezier(0.2, 0.7, 0.2, 1); }
 .study-desc { transition: color 0.35s ease; }
-.study-row:hover .study-text { transform: translateX(var(--space-3)); }
+.study-row:hover .study-text { transform: translateX(32px); }
 .study-row:hover .study-desc { color: var(--black); }
-.study-row:hover .card-arrow {
-  color: var(--black);
-  transform: translateX(4px);
+.study-row::before {
+  content: '';
+  position: absolute;
+  left: 0;
+  top: var(--space-4);
+  bottom: var(--space-4);
+  width: 12px;
+  background: var(--black);
+  -webkit-mask: url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 64 200' preserveAspectRatio='none'%3E%3Cpath d='M18,0 C18,50 46,50 46,100 C46,150 18,150 18,200' fill='none' stroke='%23000' stroke-width='36'/%3E%3C/svg%3E") 50% 0 / 100% 32px repeat-y;
+          mask: url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 64 200' preserveAspectRatio='none'%3E%3Cpath d='M18,0 C18,50 46,50 46,100 C46,150 18,150 18,200' fill='none' stroke='%23000' stroke-width='36'/%3E%3C/svg%3E") 50% 0 / 100% 32px repeat-y;
+  clip-path: inset(0 0 100% 0);
+  transition: clip-path 0.6s cubic-bezier(0.2, 0.7, 0.2, 1) 0.05s;
+  pointer-events: none;
 }
+.study-row:hover::before { clip-path: inset(0 0 0 0); animation: study-wave 1.8s linear infinite; }
+@keyframes study-wave { to { -webkit-mask-position: 50% 32px; mask-position: 50% 32px; } }
 .study-row-soon:hover .study-text { transform: none; }
+.study-row-soon::before { display: none; }
 @media (prefers-reduced-motion: reduce) {
-  .study-text, .study-desc { transition: none; }
+  .study-text, .study-desc, .study-row::before { transition: none; }
+  .study-row:hover::before { animation: none; }
 }
 /* Not published yet: no arrow, no pointer, and a status label beside the title. */
 .study-row-soon { cursor: default; }
@@ -137,6 +153,7 @@
 
 /* ─── MOBILE ─── */
 @media (max-width: 768px) {
+  .study-row::before { top: var(--space-3); bottom: 20px; }
   .study-row { padding: var(--space-3) 0 20px; gap: var(--space-3); }
   .study-title { font-size: var(--size-h2); }
   .study-desc { font-size: var(--size-body); }
