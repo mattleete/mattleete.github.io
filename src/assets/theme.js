@@ -116,4 +116,25 @@
     window.addEventListener('scroll', onScroll, { passive: true });
     window.addEventListener('resize', () => { measure(); update(); syncWavePin(); });
   }
+
+  // ─── CURRENT NAV ITEM ON HOME ───
+  // Other pages get .is-current from base.njk. On home, underline Work or Play
+  // while that section fills the middle of the screen; nothing over the hero.
+  (function () {
+    const links = Array.from(document.querySelectorAll('.nav-link[href^="index.html#"]'));
+    const ids = links.map((a) => a.getAttribute('href').split('#')[1]);
+    const sections = ids.map((id) => document.getElementById(id)).filter(Boolean);
+    if (!sections.length || !('IntersectionObserver' in window)) return;
+    const visible = new Set();
+    const navIo = new IntersectionObserver((entries) => {
+      entries.forEach((e) => (e.isIntersecting ? visible.add(e.target.id) : visible.delete(e.target.id)));
+      const cur = ids.find((id) => visible.has(id));
+      links.forEach((a) => {
+        const on = a.getAttribute('href') === 'index.html#' + cur;
+        a.classList.toggle('is-current', on);
+        if (on) a.setAttribute('aria-current', 'location'); else a.removeAttribute('aria-current');
+      });
+    }, { rootMargin: '-45% 0px -45% 0px' });
+    sections.forEach((s) => navIo.observe(s));
+  })();
 })();

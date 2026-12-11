@@ -222,6 +222,9 @@ nav:not(.nav-links):has(.nav-links.open) {
   color: #000000;
 }
 
+/* Current section: bold (the pill stays for hover). On the home page
+   theme.js moves .is-current between Work and Play as you scroll. */
+.nav-link.is-current { font-weight: 700; }
 /* ─── HAMBURGER ─── */
 .nav-hamburger {
   display: none;
