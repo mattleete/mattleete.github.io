@@ -70,9 +70,7 @@ The fund prioritised the chosen concepts in its product roadmap, adopted the fra
 
 ## Reflection | Simple can come from the whole experience
 
-The brief started with journey mapping, and as the work went on it became clear that the fund needed something it could apply beyond a single journey. We pivoted to a CX framework for every interaction with the fund, and in my opinion not being married to the original brief, and pivoting when it was appropriate, was one of the most important decisions in the project.
-
-It also changed how I think about what makes something simple to understand and learn. Simplifying things on a micro scale, a screen or a single task at a time, is part of it, and sometimes looking at the whole experience is what allows even complex interactions to feel simple. Super is complex and we weren't going to change that, but when every interaction followed the same pattern of a reason to engage, an action and a return, members could learn it once and recognise it everywhere. That was the success of this project.
+This project changed how I think about what makes something simple to understand and learn. Simplifying things on a micro scale, a screen or a single task at a time, is part of it, and sometimes looking at the whole experience is what allows even complex interactions to feel simple. Super is complex and we weren't going to change that, but when every interaction followed the same pattern of a reason to engage, an action and a return, members could learn it once and recognise it everywhere. That was the success of this project.
 
 <div class="cs-image-full"><div class="img-ph-sm"></div></div>
 <div class="cs-image-caption">Image needed: the three-part framework template on its own, reason to engage, action and return</div>
