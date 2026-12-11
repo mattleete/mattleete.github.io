@@ -121,6 +121,8 @@
   transition: opacity 0.4s ease;
 }
 .study-row:hover::before { opacity: 1; }
+/* Dark mode: same grey tone as the dark mesh (design-system.css). */
+[data-theme="dark"] .study-row::before { filter: saturate(0.2) brightness(1.6); }
 .study-row-soon::before { display: none; }
 .mesh { transition: opacity 0.6s ease; }
 body:has(.study-row:not(.study-row-soon):hover) .mesh { opacity: 0; }
