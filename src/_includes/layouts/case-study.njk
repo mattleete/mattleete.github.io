@@ -51,7 +51,8 @@ footerStyle: simple
 {%- endif %}
 
 <div class="cs-locked"{% if gated %} hidden{% endif %}>
-{# ── Hero image ───────────────────────────────────────────────────────── #}
+{# ── Hero image (set no_hero: true to leave it out) ───────────────────── #}
+{%- if not no_hero %}
 <div class="cs-hero-image">
   {%- if hero_html %}
   {{ hero_html | safe }}
@@ -63,6 +64,7 @@ footerStyle: simple
 </div>
 {%- if hero_caption %}
 <div class="cs-image-caption" style="max-width:var(--content-width);margin:0 auto;padding:0 64px;">{{ hero_caption }}</div>
+{%- endif %}
 {%- endif %}
 
 <div class="cs-content">

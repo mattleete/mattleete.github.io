@@ -12,7 +12,7 @@ meta:
 gated: true
 draft: false
 next: spix
-hero_image: /images/super-fund/hero.png
+no_hero: true
 ---
 
 ## Context | High-value members were leaving as their careers grew
