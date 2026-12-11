@@ -68,13 +68,11 @@ The fund prioritised the chosen concepts in its product roadmap, adopted the fra
 <div class="cs-image-full fit"><img class="cs-shot" style="max-height:600px;width:auto;margin:0 auto;display:block" src="/images/super-fund/your-super-so-far.png" alt="A phone screen greeting Charlie, congratulating them that their super just passed $1,000, with a button to take a look"></div>
 <div class="cs-image-caption">A concept screen redrawn with dummy data and no fund branding</div>
 
-## Reflection | The persona stopped doing work halfway through
+## Reflection | Simple can come from the whole experience
 
-We built the persona as a single member, Charlie, at the two points the fund most needed to get right: joining at 18 through a part-time supermarket job, and changing jobs at 20, when they would decide whether to stay with the fund or leave it. It was very useful for aligning the fund's team on who we were designing for early on, but as the work became more touchpoint-focused it turned into a reference point rather than a design tool.
+The brief started with journey mapping, and as the work went on it became clear that the fund needed something it could apply beyond a single journey. We pivoted to a CX framework for every interaction with the fund, and in my opinion not being married to the original brief, and pivoting when it was appropriate, was one of the most important decisions in the project.
 
-The clearest example was the reasons to stay concept. At 20, Charlie's most pressing concern was paying rent and still having money for the weekend, and the concept we designed for that stage was a goal-setting tool built around saving for a first home deposit. It was a reasonable concept, but it answered a long-term ambition rather than the problem the persona told us Charlie had at that point.
-
-If I ran this again I would check each concept against the persona's goals and anxieties at its stage, which I think would have produced sharper and more differentiated concepts.
+It also changed how I think about what makes something simple to understand and learn. Simplifying things on a micro scale, a screen or a single task at a time, is part of it, and sometimes looking at the whole experience is what allows even complex interactions to feel simple. Super is complex and we weren't going to change that, but when every interaction followed the same pattern of a reason to engage, an action and a return, members could learn it once and recognise it everywhere. That was the success of this project.
 
 <div class="cs-image-full"><div class="img-ph-sm"></div></div>
-<div class="cs-image-caption">Image needed: Charlie at 18 and at 20, with what each stage needed from the fund</div>
+<div class="cs-image-caption">Image needed: the three-part framework template on its own, reason to engage, action and return</div>
