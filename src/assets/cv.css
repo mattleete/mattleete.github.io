@@ -42,11 +42,12 @@ border-top: 1px solid var(--border-default);
 align-items: baseline;
   }
   .cv-row:last-child { border-bottom: 1px solid var(--border-default); }
-  .cv-org {
+  /* Role (or degree) is the bold top line; company (or university) sits under it. */
+  .cv-position {
 font-size: var(--size-body); font-weight: 600;
 color: var(--text-primary);
   }
-  .cv-position {
+  .cv-org {
 font-size: var(--size-body); font-weight: 400;
 color: var(--text-secondary); margin-top: 2px;
   }
