@@ -80,11 +80,21 @@
       wave.style.position = prev;
     };
 
+    // pinTop and the band height only change on resize or when the menu
+    // opens, so they're read then, not on every scroll frame. Reading layout
+    // while scrolling forced the phone to recalculate the page each frame.
+    let pinTop = 0, half = 0, lastFill = -1;
+    const read = () => {
+      pinTop = parseFloat(getComputedStyle(wave).top) || 0;
+      half   = wave.offsetHeight / 2;
+    };
     const update = () => {
-      const pinTop = parseFloat(getComputedStyle(wave).top) || 0;
-      const max    = pinTop + wave.offsetHeight / 2;   // until the top edge exits
-      const past   = window.scrollY - (flowTop - pinTop);
-      wave.style.setProperty('--wave-fill', Math.min(Math.max(past, 0), max) + 'px');
+      const max  = pinTop + half;   // until the top edge exits
+      const past = window.scrollY - (flowTop - pinTop);
+      const fill = Math.round(Math.min(Math.max(past, 0), max));
+      if (fill === lastFill) return;   // nothing to repaint
+      lastFill = fill;
+      wave.style.setProperty('--wave-fill', fill + 'px');
     };
 
     let ticking = false;
@@ -108,13 +118,26 @@
       } else {
         wave.style.removeProperty('--wave-pin-offset');
       }
+      read();
       update();   // the fill's extent depends on where the wave now rests
     };
 
     measure();
+    read();
     update();
     window.addEventListener('scroll', onScroll, { passive: true });
-    window.addEventListener('resize', () => { measure(); update(); syncWavePin(); });
+    // Phones fire resize whenever the address bar slides in or out while
+    // scrolling. Only a width change can move the wave, so ignore the rest.
+    let lastW = window.innerWidth;
+    window.addEventListener('resize', () => {
+      if (window.innerWidth === lastW) return;
+      lastW = window.innerWidth;
+      measure(); syncWavePin();
+    });
+    // The font and images can shift the page above the wave once they land.
+    const remeasure = () => { measure(); lastFill = -1; update(); };
+    window.addEventListener('load', remeasure);
+    if (document.fonts && document.fonts.ready) document.fonts.ready.then(remeasure);
   }
 
   // ─── CURRENT NAV ITEM ON HOME ───
