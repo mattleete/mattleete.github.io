@@ -1,0 +1,31 @@
+/* Touch feedback (phones and tablets only).
+   Hover effects only run with a mouse, so on a phone a tap used to change
+   nothing until the next page appeared. Here a press inverts what you
+   touched to the opposite theme (Matt, 13 Dec 2026): a project row becomes a
+   dark tile in light mode and a light tile in dark mode, and links and
+   buttons take their hover look. theme.js adds .is-pressed on tap so the
+   tile stays inverted until the next page loads, and adds the haptic tick.
+   Loaded on every page by base.njk. */
+@media (hover: none) {
+  a, button { -webkit-tap-highlight-color: transparent; }
+
+  .study-row:not(.study-row-soon):active,
+  .study-row.is-pressed {
+    background: var(--black);
+    color: var(--white);
+    border-top-color: transparent;
+    border-radius: 12px;
+    /* Grows the tile past the text without moving anything. */
+    box-shadow: 0 0 0 12px var(--black);
+  }
+  .study-row:not(.study-row-soon):active .study-desc,
+  .study-row.is-pressed .study-desc { color: var(--white); }
+  .study-row:not(.study-row-soon):active .tag,
+  .study-row.is-pressed .tag { color: var(--white); border-color: var(--white); }
+
+  .nav-link:active, .nav-link.is-pressed { background: #ffffff; color: #000000; }
+  .btn:active, .btn.is-pressed,
+  .btn-primary:active, .btn-primary.is-pressed { background: transparent; color: var(--black); }
+  .btn-secondary:active, .btn-secondary.is-pressed { background: var(--black); color: var(--white); }
+  .footer-link:active, .footer-link.is-pressed { background: var(--black); color: var(--white); border-radius: 4px; box-shadow: 0 0 0 4px var(--black); }
+}

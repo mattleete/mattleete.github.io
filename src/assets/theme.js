@@ -152,3 +152,49 @@
     img.addEventListener('load', function () { img.classList.add('is-loaded'); }, { once: true });
   });
 })();
+
+// ─── TOUCH FEEDBACK ───
+// Pairs with assets/touch.css. On touch screens only: a tap on a link or
+// button gives a small haptic tick, and a link that opens a new page in this
+// tab stays inverted (.is-pressed) until that page appears.
+// Haptics: Android uses navigator.vibrate. iPhones don't support it, so we
+// click a hidden iOS "switch" checkbox, which Safari (iOS 18+) answers with a
+// system haptic. Older iPhones simply get no tick.
+(function () {
+  if (!window.matchMedia || !window.matchMedia('(hover: none)').matches) return;
+
+  // iOS Safari only applies :active when the page listens for touches.
+  document.addEventListener('touchstart', function () {}, { passive: true });
+
+  let iosSwitch = null;
+  function tick() {
+    if (navigator.vibrate) { try { navigator.vibrate(10); } catch (e) {} return; }
+    if (!iosSwitch) {
+      iosSwitch = document.createElement('label');
+      iosSwitch.setAttribute('aria-hidden', 'true');
+      iosSwitch.style.cssText = 'position:fixed;width:1px;height:1px;opacity:0;pointer-events:none;overflow:hidden;';
+      const input = document.createElement('input');
+      input.type = 'checkbox';
+      input.setAttribute('switch', '');
+      input.tabIndex = -1;
+      iosSwitch.appendChild(input);
+      document.body.appendChild(iosSwitch);
+    }
+    iosSwitch.click();
+  }
+
+  document.addEventListener('click', function (e) {
+    const el = e.target.closest('a[href], button');
+    if (!el || el.closest('.study-row-soon')) return;
+    tick();
+    const href = el.getAttribute('href') || '';
+    const leaves = el.tagName === 'A' && href.charAt(0) !== '#' && !/^(mailto|tel):/.test(href) && el.target !== '_blank';
+    if (leaves) el.classList.add('is-pressed');
+  });
+
+  // Coming back with the Back button can restore the old page as it was
+  // left, still pressed. Clear it.
+  window.addEventListener('pageshow', function () {
+    document.querySelectorAll('.is-pressed').forEach(function (n) { n.classList.remove('is-pressed'); });
+  });
+})();
