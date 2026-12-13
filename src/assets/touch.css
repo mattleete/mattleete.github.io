@@ -17,9 +17,11 @@
     background: var(--black);
     color: var(--white);
     border-top-color: transparent;
-    border-radius: 12px;
-    /* Grows the tile past the text without moving anything. */
-    box-shadow: 0 0 0 12px var(--black);
+    /* Full screen width, square corners (Matt, 13 Dec 2026). The shadow
+       paints the colour far out to both sides without moving anything; the
+       clip trims it to the screen edges and 12px above and below the row. */
+    box-shadow: 0 0 0 100vmax var(--black);
+    clip-path: inset(-12px -100vmax);
   }
   .study-row:not(.study-row-soon):active .study-desc,
   .study-row.is-pressed .study-desc { color: var(--white); }
