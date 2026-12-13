@@ -10,10 +10,11 @@ display: flex;
 align-items: flex-end;
 justify-content: space-between;
 gap: 24px;
-padding-bottom: 40px;
-border-bottom: 1px solid var(--border-default);
-margin-bottom: 64px;
+/* The wave divider follows the header (as on About and Contact), so no
+   hairline here: the wave is the divider. Even space above and below it. */
+padding-bottom: 64px;
   }
+  .page > .wave-divider { margin-bottom: 64px; }
   .cv-name {
 font-size: var(--size-h1); font-weight: 600;
 letter-spacing: -0.03em; line-height: 1;
@@ -59,14 +60,15 @@ white-space: nowrap;
   @media print {
 nav, footer, .btn, .mesh { display: none !important; }
 .page { padding: 40px; max-width: 100%; }
-.cv-header { padding-bottom: 24px; margin-bottom: 40px; }
+.cv-header { padding-bottom: 24px; margin-bottom: 40px; border-bottom: 1px solid var(--border-default); }
 body { color: #000; background: #fff; }
   }
 
   /* ─── RESPONSIVE ─── */
   @media (max-width: 640px) {
 .page { padding: 48px 24px 80px; }
-.cv-header { flex-direction: column; align-items: flex-start; gap: 24px; }
+.cv-header { flex-direction: column; align-items: flex-start; gap: 24px; padding-bottom: 40px; }
+.page > .wave-divider { margin-bottom: 40px; }
 .cv-row { grid-template-columns: 1fr; gap: 4px; }
 .cv-dates { text-align: left; }
   }
