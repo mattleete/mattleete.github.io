@@ -62,9 +62,12 @@
     });
   }
 
-  slot1.querySelector('.slot-word').style.opacity = '0';
-  slot2.querySelector('.slot-word').style.opacity = '0';
-  setTimeout(runCycle, 500);
+  // The first pair is already in the HTML and visible on load, so the
+  // headline reads straight away. Hold it, then start scrambling from pair 2.
+  if (pairs.length > 1) {
+    index = 1;
+    setTimeout(runCycle, HOLD);
+  }
 })();
 
 // ─── 3D BLOB (Three.js) ───

@@ -44,7 +44,6 @@
   position: absolute;
   left: 0; top: 0;
   white-space: nowrap;
-  opacity: 0;
   transition: none;
 }
 .hero-name {
