@@ -9,6 +9,7 @@ Reference for keeping this repo clean. Done in the 2026-08 housekeeping pass; th
 ### 1. `src/` is public — treat it that way
 Eleventy builds **everything** in `src/` into `_site/`, which GitHub Actions deploys. So `src/` contains **only** finished content, layouts and the assets they use. Anything present is reachable by URL once built (Markdown with `draft: true` is the one exception — it is never built, but it is still visible in the public repo).
 - ✅ In `src/`: content files (`*.md`, `_data/*.yml`), layouts (`_includes/`), `assets/` (CSS/JS), `images/`, the CV PDF, `admin/` (the CMS).
+- **Images: keep them small.** Save new images as WebP, at most 1800px wide (about 30–150 KB each). A 1 MB PNG adds seconds on a phone. The build adds `loading="lazy"` and width/height to every image automatically (`imageLoading` in `.eleventy.js`).
 - ❌ Not in `src/`: drafts you haven't cleared, scratch files, design source, internal notes, local settings.
 - `_site/` is build output: gitignored, never edited, never committed.
 

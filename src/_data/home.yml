@@ -4,9 +4,9 @@ hero:
   joiner: "into"
   # Cycles through these pairs: "Turn {first} into {second}"
   pairs:
-    - { first: "apathy", second: "joy" }
     - { first: "chaos", second: "clarity" }
     - { first: "friction", second: "flow" }
+    - { first: "apathy", second: "joy" }
   name: "Matt Leete"
   role: "Product Designer"
 
@@ -19,17 +19,17 @@ sections:
         desc: "Designing a superannuation experience that builds confidence, competence and engagement."
         tags: ["Product Design", "CX", "Journey Mapping"]
         href: portfolio-case-study-super-fund.html
-        image: /images/super-fund/card.png
+        image: /images/super-fund/card.webp
       - title: "Making unknown trustworthy"
         desc: "Designing an internal AI product to build trust with users."
         tags: ["Product Design", "UX", "AI"]
         href: portfolio-case-study-ai-accelerator.html
-        image: /images/ai-accelerator/card.png
+        image: /images/ai-accelerator/card.webp
       - title: "Making formidable fun"
         desc: "Helping people with impaired speech get the most out of gaming with my award-winning startup, Spix App."
         tags: ["Product Design", "Accessibility", "Interaction"]
         href: portfolio-case-study-spix.html
-        image: /images/spix/card.png
+        image: /images/spix/card.webp
 
   - id: play
     title: "Play"
@@ -39,15 +39,15 @@ sections:
         desc: "A World Cup fantasy football game for my friends."
         tags: ["Product Design", "AI"]
         href: portfolio-case-study-occypicks.html
-        image: /images/occypicks/card.png
+        image: /images/occypicks/card.webp
       - title: "Sound of Mind"
         desc: "An EEG-modulated soundscape for group walking meditation, published at MOCO '20 and TEI '21."
         tags: ["Research", "Interaction Design"]
         href: portfolio-case-study-sound-of-mind.html
-        image: /images/sound-of-mind/card.jpg
+        image: /images/sound-of-mind/card.webp
       - title: "Create Calm"
         desc: "An exploration into human-computer collaboration using machine learning and AI."
         tags: ["Research", "Interaction Design", "AI"]
         href: portfolio-case-study-create-calm.html
-        image: /images/create-calm/card.jpg
+        image: /images/create-calm/card.webp
 

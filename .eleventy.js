@@ -80,6 +80,47 @@ module.exports = function (eleventyConfig) {
   eleventyConfig.addFilter("bySlug", (collection, slug) =>
     (collection || []).find((p) => p.fileSlug === slug));
 
+  // ── Image loading (page speed) ───────────────────────────────────────
+  // On every built page: images below the first screen load only as the
+  // visitor scrolls to them (loading="lazy"), and every local image gets its
+  // real width/height so the page doesn't jump as they arrive. The first
+  // image on a page (when it has no hero) and any hero image (.cs-hero-media)
+  // load straight away, because they are on screen at load. Works for images added in /admin/ too.
+  // Keep new images small: WebP, at most 1800px wide (see HOUSEKEEPING.md).
+  const { imageSize } = require("image-size");
+  const fs = require("fs");
+  const path = require("path");
+  const dims = new Map();
+  function sizeOf(src) {
+    if (!/^\/?images\//.test(src)) return null;
+    if (!dims.has(src)) {
+      try { dims.set(src, imageSize(fs.readFileSync(path.join("src", src.replace(/^\//, ""))))); }
+      catch (e) { dims.set(src, null); }
+    }
+    return dims.get(src);
+  }
+  eleventyConfig.addTransform("imageLoading", function (content) {
+    if (!(this.page.outputPath || "").endsWith(".html")) return content;
+    // A page with a hero (image or video) has its first screen covered, so only
+    // the hero is eager there; otherwise the first image is.
+    let first = !/class="[^"]*cs-hero-media/.test(content);
+    return content.replace(/<img\b[^>]*>/g, (tag) => {
+      const src = (tag.match(/\ssrc="([^"]+)"/) || [])[1];
+      if (!src) return tag; // the lightbox's empty <img>
+      let out = tag;
+      const isHero = /class="[^"]*cs-hero-media/.test(tag);
+      if (!/\sloading=/.test(out)) {
+        out = out.replace(/^<img\b/, first || isHero ? '<img fetchpriority="high"' : '<img loading="lazy" decoding="async"');
+      }
+      if (!/\swidth=/.test(out)) {
+        const d = sizeOf(src);
+        if (d) out = out.replace(/^<img\b/, `<img width="${d.width}" height="${d.height}"`);
+      }
+      first = false;
+      return out;
+    });
+  });
+
   return {
     dir: { input: "src", output: "_site", includes: "_includes", data: "_data" },
     htmlTemplateEngine: false,

@@ -12,7 +12,7 @@ meta:
 gated: false
 draft: false
 next: occypicks
-hero_image: /images/create-calm/hero.jpg
+hero_image: /images/create-calm/hero.webp
 hero_caption: "Create Calm turning a pose into music, with the current chord and scores along the bottom"
 ---
 
@@ -24,7 +24,7 @@ In 2020 most work on reading emotion from the body, or turning movement into mus
 - **One hard constraint:** it had to run in a browser with only a laptop webcam, so nobody had to install anything during COVID-19 restrictions.
 - **Three stages:** recognise emotion, translate it, and express it as music.
 
-<div class="cs-image-full fit"><img class="cs-shot" src="/images/create-calm/pipeline.png" alt="A table of options across five steps, physical input, vision model, machine learning model, composition and sound generation, with a highlighted path through human pose, PoseNet, regression, Markov chain and Tone.js"></div>
+<div class="cs-image-full fit"><img class="cs-shot" src="/images/create-calm/pipeline.webp" alt="A table of options across five steps, physical input, vision model, machine learning model, composition and sound generation, with a highlighted path through human pose, PoseNet, regression, Markov chain and Tone.js"></div>
 <div class="cs-image-caption">The options I weighed at each stage, and the path I took through them</div>
 
 ## Approach | Nine poses trained the model, and two parts of the music carried emotion
@@ -35,7 +35,7 @@ In 2020 most work on reading emotion from the body, or turning movement into mus
 - **Music:** valence drove the harmony, from major and simple to minor and complex, and arousal drove the timbre, brightening the sound and shortening each note.
 - **Response:** timbre changed almost instantly while harmony followed the chords, which gave an immediate response and a slower, more expressive one.
 
-<div class="cs-image-full fit"><img class="cs-shot" src="/images/create-calm/poses-on-circumplex.jpg" alt="Eight webcam frames of the same person in different poses, each overlaid with the tracked skeleton, arranged around a chart of emotion words, with a ninth neutral pose in the centre"></div>
+<div class="cs-image-full fit"><img class="cs-shot" src="/images/create-calm/poses-on-circumplex.webp" alt="Eight webcam frames of the same person in different poses, each overlaid with the tracked skeleton, arranged around a chart of emotion words, with a ninth neutral pose in the centre"></div>
 <div class="cs-image-caption">The nine training poses, placed on Russell's circumplex of affect</div>
 
 ## Result | About 20 people tried it, and showed where it broke
@@ -57,5 +57,5 @@ I took on a harder technical challenge than I had a backup plan for, and a forma
 
 A structured study earlier would have surfaced what I only named at the end. Because it reads posture passively, and arguably reads posture rather than emotion, Create Calm works more as a tool for self-reflection than for deliberate expression, which changes how it should be designed.
 
-<div class="cs-image-full fit"><img class="cs-shot" src="/images/create-calm/training-poses.jpg" alt="Nine webcam frames of the same person in the training poses, each overlaid with the tracked skeleton"></div>
+<div class="cs-image-full fit"><img class="cs-shot" src="/images/create-calm/training-poses.webp" alt="Nine webcam frames of the same person in the training poses, each overlaid with the tracked skeleton"></div>
 <div class="cs-image-caption">The single, carefully posed training set</div>

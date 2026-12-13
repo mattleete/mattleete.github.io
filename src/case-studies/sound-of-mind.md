@@ -12,7 +12,7 @@ meta:
 gated: false
 draft: false
 next: occypicks
-hero_image: /images/sound-of-mind/hero.jpg
+hero_image: /images/sound-of-mind/hero.webp
 hero_caption: "A group walking meditation session"
 ---
 
@@ -27,7 +27,7 @@ This was my Master of Interaction Design research project at the University of S
 - built the system and set up the tech stack
 - ran the sessions and synthesised the findings
 
-![Participants standing in a darkened studio during a walking meditation session, with the sound equipment on the floor](/images/sound-of-mind/session.jpg "A walking meditation session in the studio")
+![Participants standing in a darkened studio during a walking meditation session, with the sound equipment on the floor](/images/sound-of-mind/session.webp "A walking meditation session in the studio")
 
 ## Approach | Brainwaves shaped the soundscape, and body maps captured the experience
 
@@ -38,7 +38,7 @@ This was my Master of Interaction Design research project at the University of S
 
 We ran two sessions with 8–10 participants each.
 
-![A grid of participants' body maps, each a row of body outlines with coloured markings and handwritten notes](/images/sound-of-mind/body-maps.jpg "Participants' body maps from the sessions")
+![A grid of participants' body maps, each a row of body outlines with coloured markings and handwritten notes](/images/sound-of-mind/body-maps.webp "Participants' body maps from the sessions")
 
 ## Result | An experience timeline and two peer-reviewed papers
 
@@ -69,4 +69,4 @@ Redesigning the session around the body scans worked for both sides. It gave par
 
 If I ran the research again, I'd design the lead-up to the session as well. Participants told us they brought their day into the practice, and those who arrived stressed found it harder to engage, so a calmer lead-up would likely improve the experience and make the results more consistent.
 
-![Participants sitting in a circle on the studio floor, discussing their body maps after a session](/images/sound-of-mind/focus-group.jpg "Discussing body maps in the focus group after a session")
+![Participants sitting in a circle on the studio floor, discussing their body maps after a session](/images/sound-of-mind/focus-group.webp "Discussing body maps in the focus group after a session")

@@ -12,7 +12,7 @@ meta:
 gated: false
 draft: false
 next: ai-accelerator
-hero_image: /images/spix/hero.png
+hero_image: /images/spix/hero.webp
 hero_caption: "The Spix App banner"
 ---
 
@@ -40,7 +40,7 @@ We ran research, co-design workshops and usability testing with people with impa
 
 We designed against WCAG and built a working proof of concept with the developers.
 
-<div class="cs-image-full fit"><img class="cs-shot" src="/images/spix/phrase-wheel.png" alt="A six-position phrase wheel with Push the point selected at 12 o'clock, and a hold key in the centre"></div>
+<div class="cs-image-full fit"><img class="cs-shot" src="/images/spix/phrase-wheel.webp" alt="A six-position phrase wheel with Push the point selected at 12 o'clock, and a hold key in the centre"></div>
 <div class="cs-image-caption">The phrase wheel, illustrated for this page rather than taken from the original designs</div>
 
 ## Result | The concept won its category and a funded accelerator place

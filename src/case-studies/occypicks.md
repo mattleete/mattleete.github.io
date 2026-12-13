@@ -25,7 +25,7 @@ meta:
 draft: false
 hero_html: >
   <video class="cs-hero-media" autoplay muted loop playsinline
-  poster="images/occypicks/occy-poster.png">
+  poster="images/occypicks/occy-poster.webp">
     <source src="images/occypicks/occy.mp4" type="video/mp4">
   </video>
 gated: false
@@ -46,8 +46,8 @@ I set four goals before designing anything:
 The constraints were fixed: 48 teams and 23 players meant about two teams each, and most people would only open it on their phone.
 
 <div class="cs-image-half-grid">
-<div class="cs-image-half"><img class="cs-phone" src="images/occypicks/m-landing.png" alt="OccyPicks on mobile, landing page"></div>
-<div class="cs-image-half"><img class="cs-phone" src="images/occypicks/m-leaderboard.png" alt="OccyPicks on mobile, leaderboard"></div>
+<div class="cs-image-half"><img class="cs-phone" src="images/occypicks/m-landing.webp" alt="OccyPicks on mobile, landing page"></div>
+<div class="cs-image-half"><img class="cs-phone" src="images/occypicks/m-leaderboard.webp" alt="OccyPicks on mobile, leaderboard"></div>
 </div>
 <div class="cs-image-caption">Mobile, where the game was actually played</div>
 
@@ -61,7 +61,7 @@ The key decision was a scoring rule. I split the 48 teams into four tiers by FIF
 
 I built it in React and Supabase and ran it for the whole tournament.
 
-![The OccyPicks rules screen explaining the scoring system](images/occypicks/rules.png "The rules screen, with the whole game stated in a few sentences")
+![The OccyPicks rules screen explaining the scoring system](images/occypicks/rules.webp "The rules screen, with the whole game stated in a few sentences")
 
 ## Result | The tiers finished within 3.8 points of each other
 
@@ -73,7 +73,7 @@ I built it in React and Supabase and ran it for the whole tournament.
 
 Running it live found problems no prototype would have: an API rate limit broke live scores, a shootout scoring rule was subtly wrong, and some people got stuck at onboarding. I kept designing while it ran, and added a post-season analysis view so the tournament had an ending in the app.
 
-![OccyPicks post-season analysis, with the final standings](images/occypicks/postseason-analysis.png "Post-season analysis: final standings, top teams and how each tier performed")
+![OccyPicks post-season analysis, with the final standings](images/occypicks/postseason-analysis.webp "Post-season analysis: final standings, top teams and how each tier performed")
 
 ## Reflection | Fair on average, and still decided by luck
 
@@ -81,5 +81,5 @@ The multiplier was fair on average, but with only two teams each, the result sti
 
 The other thing I would keep from this is building what I design and then living with it, because operating the game for a month taught me more than any prototype did.
 
-<div class="cs-image-full tall"><img class="cs-shot" src="images/occypicks/leaderboard.png" alt="The OccyPicks live leaderboard"></div>
+<div class="cs-image-full tall"><img class="cs-shot" src="images/occypicks/leaderboard.webp" alt="The OccyPicks live leaderboard"></div>
 <div class="cs-image-caption">The live standings, where a single hot run could move you up the table</div>

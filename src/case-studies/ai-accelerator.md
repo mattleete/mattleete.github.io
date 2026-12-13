@@ -12,7 +12,7 @@ meta:
 gated: true
 draft: false
 next: super-fund
-hero_image: /images/ai-accelerator/hero.png
+hero_image: /images/ai-accelerator/hero.webp
 hero_caption: "A detailed report with a passage highlighted and its source excerpts open in the side panel, redrawn with dummy content"
 ---
 
