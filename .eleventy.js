@@ -17,6 +17,8 @@ module.exports = function (eleventyConfig) {
 
   // Footer year — computed at build time, so it never goes stale.
   eleventyConfig.addGlobalData("year", () => new Date().getFullYear());
+  // Cache-buster for CSS/JS links (base.njk): new on every build.
+  eleventyConfig.addGlobalData("buildId", () => Date.now().toString(36));
 
   // Global data may be written in YAML (src/_data/*.yml) — friendlier for the CMS than JSON.
   eleventyConfig.addDataExtension("yml,yaml", (contents) => yaml.load(contents));

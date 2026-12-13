@@ -8,6 +8,9 @@
    Loaded on every page by base.njk. */
 @media (hover: none) {
   a, button { -webkit-tap-highlight-color: transparent; }
+  /* Instant: no fades on the press itself. */
+  .study-row, .study-row .study-desc, .study-row .tag,
+  .nav-link, .btn, .btn-primary, .btn-secondary, .footer-link { transition: none; }
 
   .study-row:not(.study-row-soon):active,
   .study-row.is-pressed {
@@ -28,4 +31,22 @@
   .btn-primary:active, .btn-primary.is-pressed { background: transparent; color: var(--black); }
   .btn-secondary:active, .btn-secondary.is-pressed { background: var(--black); color: var(--white); }
   .footer-link:active, .footer-link.is-pressed { background: var(--black); color: var(--white); border-radius: 4px; box-shadow: 0 0 0 4px var(--black); }
+}
+
+/* Loading bar: once a tapped link starts opening another page, a thin bar
+   runs along the very top so it's clear something is happening, even on a
+   slow connection. theme.js adds .is-navigating to <html>. */
+@media (hover: none) {
+  html.is-navigating::after {
+    content: '';
+    position: fixed;
+    top: 0; left: 0;
+    height: 3px;
+    width: 100%;
+    z-index: 1000;
+    background: var(--accent);
+    transform-origin: left;
+    animation: nav-bar 2.5s cubic-bezier(0.1, 0.7, 0.2, 1) forwards;
+  }
+  @keyframes nav-bar { from { transform: scaleX(0); } to { transform: scaleX(0.9); } }
 }

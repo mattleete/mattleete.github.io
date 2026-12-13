@@ -154,17 +154,17 @@
 })();
 
 // ─── TOUCH FEEDBACK ───
-// Pairs with assets/touch.css. On touch screens only: a tap on a link or
-// button gives a small haptic tick, and a link that opens a new page in this
-// tab stays inverted (.is-pressed) until that page appears.
+// Pairs with assets/touch.css. On touch screens only:
+// - the moment a finger lands on a link or button it inverts (.is-pressed);
+//   if the finger moves (a scroll) it lets go again
+// - on the tap itself: a small haptic tick, and for a link to another page
+//   the press stays on and a thin bar runs along the top until it loads
 // Haptics: Android uses navigator.vibrate. iPhones don't support it, so we
 // click a hidden iOS "switch" checkbox, which Safari (iOS 18+) answers with a
 // system haptic. Older iPhones simply get no tick.
 (function () {
   if (!window.matchMedia || !window.matchMedia('(hover: none)').matches) return;
-
-  // iOS Safari only applies :active when the page listens for touches.
-  document.addEventListener('touchstart', function () {}, { passive: true });
+  const SEL = 'a[href], button';
 
   let iosSwitch = null;
   function tick() {
@@ -172,7 +172,7 @@
     if (!iosSwitch) {
       iosSwitch = document.createElement('label');
       iosSwitch.setAttribute('aria-hidden', 'true');
-      iosSwitch.style.cssText = 'position:fixed;width:1px;height:1px;opacity:0;pointer-events:none;overflow:hidden;';
+      iosSwitch.style.cssText = 'position:fixed;left:0;top:0;width:1px;height:1px;opacity:0;pointer-events:none;overflow:hidden;';
       const input = document.createElement('input');
       input.type = 'checkbox';
       input.setAttribute('switch', '');
@@ -183,18 +183,74 @@
     iosSwitch.click();
   }
 
+  function leavesPage(el) {
+    if (el.tagName !== 'A') return false;
+    const href = el.getAttribute('href') || '';
+    return href.charAt(0) !== '#' && !/^(mailto|tel):/.test(href) && el.target !== '_blank';
+  }
+  function clear() {
+    document.querySelectorAll('.is-pressed').forEach(function (n) { n.classList.remove('is-pressed'); });
+    document.documentElement.classList.remove('is-navigating');
+  }
+
+  let pressed = null, x0 = 0, y0 = 0;
+  document.addEventListener('touchstart', function (e) {
+    const el = e.target.closest(SEL);
+    if (!el || el.closest('.study-row-soon') || e.touches.length > 1) return;
+    pressed = el; x0 = e.touches[0].clientX; y0 = e.touches[0].clientY;
+    el.classList.add('is-pressed');
+  }, { passive: true });
+  document.addEventListener('touchmove', function (e) {
+    if (!pressed) return;
+    const t = e.touches[0];
+    if (Math.abs(t.clientX - x0) > 10 || Math.abs(t.clientY - y0) > 10) {
+      pressed.classList.remove('is-pressed'); pressed = null;
+    }
+  }, { passive: true });
+  document.addEventListener('touchcancel', function () {
+    if (pressed) { pressed.classList.remove('is-pressed'); pressed = null; }
+  }, { passive: true });
+
   document.addEventListener('click', function (e) {
-    const el = e.target.closest('a[href], button');
+    const el = e.target.closest(SEL);
     if (!el || el.closest('.study-row-soon')) return;
     tick();
-    const href = el.getAttribute('href') || '';
-    const leaves = el.tagName === 'A' && href.charAt(0) !== '#' && !/^(mailto|tel):/.test(href) && el.target !== '_blank';
-    if (leaves) el.classList.add('is-pressed');
+    if (leavesPage(el)) {
+      el.classList.add('is-pressed');
+      document.documentElement.classList.add('is-navigating');
+    } else {
+      setTimeout(function () { el.classList.remove('is-pressed'); }, 150);
+    }
+    pressed = null;
   });
 
-  // Coming back with the Back button can restore the old page as it was
-  // left, still pressed. Clear it.
-  window.addEventListener('pageshow', function () {
-    document.querySelectorAll('.is-pressed').forEach(function (n) { n.classList.remove('is-pressed'); });
+  // Coming back with the Back button can restore the old page exactly as it
+  // was left, still pressed. Clear it.
+  window.addEventListener('pageshow', clear);
+})();
+
+// ─── PREFETCH ───
+// Once the page has settled, quietly fetch the other pages of the site (just
+// the HTML and stylesheet, ~20 KB each), so tapping a project opens it from
+// the phone's cache. Skipped when the visitor has Data Saver on.
+(function () {
+  const c = navigator.connection;
+  if (c && (c.saveData || /2g/.test(c.effectiveType || ''))) return;
+  function run() {
+    const seen = new Set();
+    document.querySelectorAll('a[href$=".html"]').forEach(function (a) {
+      if (a.origin !== location.origin || a.pathname === location.pathname || seen.has(a.pathname)) return;
+      seen.add(a.pathname);
+      fetch(a.pathname, { credentials: 'same-origin' }).catch(function () {});
+    });
+    // Case studies use their own stylesheet; warm it too (same ?v= as this script).
+    if (!document.querySelector('link[href*="case-study.css"]')) {
+      const me = document.querySelector('script[src*="theme.js"]');
+      const v = me && me.src.indexOf('?v=') > -1 ? '?v=' + me.src.split('?v=')[1] : '';
+      fetch('assets/case-study.css' + v).catch(function () {});
+    }
+  }
+  window.addEventListener('load', function () {
+    (window.requestIdleCallback || function (f) { setTimeout(f, 1500); })(run);
   });
 })();

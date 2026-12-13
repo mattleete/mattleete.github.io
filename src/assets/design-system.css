@@ -137,7 +137,10 @@ a { color: inherit; }
 [data-theme="dark"] .blob-3 { background: radial-gradient(circle, rgba(134, 176, 182, 0.08) 0%, transparent 65%); }
 [data-theme="dark"] .blob-4 { background: radial-gradient(circle, rgba(83, 107, 134, 0.20) 0%, transparent 65%); }
 [data-theme="dark"] .blob-5 { background: radial-gradient(circle, rgba(155, 171, 186, 0.08) 0%, transparent 65%); }
-.blob { position: absolute; border-radius: 50%; filter: blur(90px); }
+.blob { position: absolute; border-radius: 50%; }
+/* No filter: blur() here. The radial gradients already fade to nothing, so the
+   blur added almost no softness but cost phones a lot of graphics work on
+   every page load and scroll (13 Dec 2026). */
 .blob-1 { width: 1400px; height: 1400px; top: -20%; left: -15%;    background: radial-gradient(circle, rgba(26, 86, 255, 0.32) 0%, transparent 65%); }
 .blob-2 { width: 1100px; height: 1100px; top: -10%; right: -10%;   background: radial-gradient(circle, rgba(120, 0, 255, 0.22) 0%, transparent 65%); }
 .blob-3 { width: 1500px; height: 1500px; bottom: 0%; right: -15%;  background: radial-gradient(circle, rgba(0, 210, 240, 0.26) 0%, transparent 65%); }

@@ -36,13 +36,16 @@
 <meta name="twitter:image" content="{{ site.url }}{{ site.og_image }}">
 <link rel="canonical" href="{{ pageUrl }}">
 
-<link rel="preconnect" href="https://fonts.googleapis.com">
-<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-<link href="https://fonts.googleapis.com/css2?family=Instrument+Sans:wght@400;500;600;700&display=swap" rel="stylesheet">
+{#- Font is served from this site (not Google Fonts): two fewer servers to
+    connect to before the page can show text. One variable file, all weights. #}
+<link rel="preload" href="assets/fonts/instrument-sans-latin.woff2" as="font" type="font/woff2" crossorigin>
+<style>@font-face{font-family:'Instrument Sans';font-style:normal;font-weight:400 700;font-display:swap;src:url(assets/fonts/instrument-sans-latin.woff2) format('woff2')}</style>
+{#- ?v= changes on every build, so phones never keep an old stylesheet or
+    script after a deploy. #}
 {%- for css in stylesheets %}
-<link rel="stylesheet" href="{{ css }}">
+<link rel="stylesheet" href="{{ css }}?v={{ buildId }}">
 {%- endfor %}
-<link rel="stylesheet" href="assets/touch.css">
+<link rel="stylesheet" href="assets/touch.css?v={{ buildId }}">
 </head>
 <body>
 
@@ -122,9 +125,9 @@
 </div><!-- /site-wrapper -->
 
 <!-- theme toggle + persistence, mobile nav (shared with every page) -->
-<script src="assets/theme.js"></script>
+<script src="assets/theme.js?v={{ buildId }}"></script>
 {%- for js in scripts %}
-<script src="{{ js }}"></script>
+<script src="{{ js }}?v={{ buildId }}"></script>
 {%- endfor %}
 </body>
 </html>
