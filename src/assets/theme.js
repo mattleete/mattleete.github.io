@@ -138,3 +138,17 @@
     sections.forEach((s) => navIo.observe(s));
   })();
 })();
+
+// ─── IMAGE FADE-IN ───
+// Pairs with the "image placeholder + fade-in" rules in case-study.css.
+// Images already loaded by now just drop their placeholder (no animation);
+// the rest fade in as they arrive. A failed image keeps the grey block.
+(function () {
+  const imgs = document.querySelectorAll('img[loading="lazy"]');
+  if (!imgs.length) return;
+  document.documentElement.classList.add('img-fade');
+  imgs.forEach(function (img) {
+    if (img.complete && img.naturalWidth) { img.classList.add('is-ready'); return; }
+    img.addEventListener('load', function () { img.classList.add('is-loaded'); }, { once: true });
+  });
+})();
