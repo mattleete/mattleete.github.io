@@ -1,27 +1,46 @@
 ---
-title: "Giving young super members a reason to stay"
-subtitle: "Member experience strategy, a CX framework and journey mapping for an Australian super fund with around $100B under management, with concepts that made the product roadmap."
-description: "Case study: a member experience framework and product concepts to keep young members engaged with a large Australian super fund. Password-protected."
-breadcrumb: "Work → Super fund"
+title: Giving young super members a reason to stay
+subtitle: Member experience strategy, a CX framework and example mobile app
+  implimentation for a large Australian industry superannuation fund.
+description: "Case study: a member experience framework and product concepts to
+  keep young members engaged with a large Australian super fund.
+  Password-protected."
+breadcrumb: Work → Super fund
 meta:
-  - { label: "My Role", value: "Led the CX team\nStrategy, journey mapping, concepts and facilitation" }
-  - { label: "Context", value: "Australian super fund\n~$100B funds under management" }
-  - { label: "Timeline", value: "12 weeks" }
-  - { label: "Team", value: "Team of 4\nPartner, project manager, two designers" }
-  - { label: "Deliverables", value: "CX framework\nCurrent and future state journey maps\nDesign concepts and Figma prototypes" }
+  - label: My Role
+    value: |-
+      Experience Design team lead
+      Strategy, journey mapping, concepts and facilitation
+  - label: Client
+    value: Large Australian industry superannuation fund
+  - label: Timeline
+    value: 12 weeks
+  - label: Team
+    value: >-
+      Team of 4
+
+      Partner, Project Manager, Senior Experience Designer, Junior Experience Designer
+  - label: Deliverables
+    value: |-
+      CX framework
+      Current and future state journey maps
+      Design concepts, example CX implementation and Figma prototypes
+overview:
+  challenge: " "
+  approach: " "
+  outcome: " "
 gated: true
 draft: false
 next: spix
 no_hero: true
 ---
-
 ## Context | High-value members were leaving as their careers grew
 
 The fund had a significant retention problem with members who were moving further into their careers. Many had joined through an early casual or part-time job, but had never made a deliberate choice about their super or built any connection with the brand. As their careers and balances progressed, they started to feel like they had outgrown the fund.
 
-- The product was competitive, so the issue sat in an experience that was inconsistent across channels.
-- The fund's existing research linked a lack of engagement before a job change directly to churn.
-- Members who had logged in to the app at least once had a significantly higher retention rate.
+* The product was competitive, so the issue sat in an experience that was inconsistent across channels.
+* The fund's existing research linked a lack of engagement before a job change directly to churn.
+* Members who had logged in to the app at least once had a significantly higher retention rate.
 
 I led the CX team over 12 weeks, in a team of four.
 
@@ -48,10 +67,10 @@ I led the CX team over 12 weeks, in a team of four.
 
 The fund was confident in its research, so rather than conducting more foundational member research, I ran a workshop with the fund's strategy and product teams to draw out further customer insights and map the current-state customer journey.
 
-- **Vision:** to make super surprisingly simple, with three principles: intuitive, personalised and surprising.
-- **Framework:** a template for any interaction with the fund, with a reason to engage, an action, and a return that reassured members and gave them a reason to come back.
-- **Journeys:** onboarding, reasons to stay and the job change, weighted to the job change, where members decided whether to stay.
-- **Measures:** every stage had a minimum and an ideal action, such as logging in to the app and then confirming contact details.
+* **Vision:** to make super surprisingly simple, with three principles: intuitive, personalised and surprising.
+* **Framework:** a template for any interaction with the fund, with a reason to engage, an action, and a return that reassured members and gave them a reason to come back.
+* **Journeys:** onboarding, reasons to stay and the job change, weighted to the job change, where members decided whether to stay.
+* **Measures:** every stage had a minimum and an ideal action, such as logging in to the app and then confirming contact details.
 
 I facilitated workshops with up to 20 of the fund's stakeholders, so their teams owned the framework after we left.
 
@@ -61,15 +80,13 @@ I facilitated workshops with up to 20 of the fund's stakeholders, so their teams
 </button>
 <div class="cs-image-caption">The full framework, with the fund's name and branding removed. Click to open it, then click again to zoom in.</div>
 
-## Result | Three concepts made the roadmap, and the fund came back
+## Result | A comprehensive and validated CX framework with implementation examples, and followup client engagements
 
-We tested three concepts with members from the at-risk segment, one for each journey:
+We tested and validated example concepts with members from the at-risk segment, one for each journey:
 
-- **Your super so far:** a first-login summary of what had already built up on the member's behalf.
-- **Life milestone triggers:** one relevant thing to know about their super at moments like starting a new job.
-- **Just one thing:** a single action or piece of information each time a member opened the app.
-
-Testing also de-prioritised a concept that had done well in our internal reviews, because members didn't find the problem it solved painful.
+* **Your super so far:** a first-login summary of what had already built up on the member's behalf.
+* **Life milestone triggers:** one relevant thing to know about their super at moments like starting a new job.
+* **Just one thing:** a single action or piece of information each time a member opened the app.
 
 The fund prioritised the concepts in its product roadmap, adopted the framework as a key guide for its design work, and came back to us for further CX and UX engagements.
 
