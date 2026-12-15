@@ -22,22 +22,17 @@ margin: var(--space-5) 0 96px;
   }
   .channel {
 position: relative;
-display: flex; flex-direction: column; gap: 6px;
-min-height: 180px; padding: 24px 28px;
+display: flex; align-items: center;
+padding: 28px;
 border: 2px solid var(--black);
 background: transparent; color: var(--black);
 text-decoration: none;
 transition: background 0.15s ease, color 0.15s ease, border-color 0.15s ease;
   }
-  .channel-platform {
-font-size: var(--size-micro); font-weight: 500; letter-spacing: 0.12em;
-text-transform: uppercase; color: var(--text-tertiary);
-  }
   .channel-value {
 font-size: var(--size-h2); font-weight: 600; letter-spacing: -0.02em;
-color: inherit; margin-top: auto;
+color: inherit;
   }
-  .channel-sub { font-size: var(--size-small); color: var(--text-secondary); }
   .channel-arrow { display: inline-block; transition: transform 0.2s; }
   .channel-wave {
 position: absolute; inset: -6px;
@@ -53,8 +48,6 @@ opacity: 0; transition: opacity 0.2s ease;
   }
   /* Pressed: inverted colours (and on keyboard focus, a clear outline). */
   .channel:active { background: var(--black); color: var(--bg); border-color: var(--black); }
-  .channel:active .channel-platform,
-  .channel:active .channel-sub { color: var(--bg); }
   .channel:active .channel-wave { opacity: 0; }
   .channel:focus-visible { outline: 2px solid var(--accent); outline-offset: 4px; }
 
@@ -72,7 +65,7 @@ font-size: var(--size-body); color: var(--text-secondary);
 
   @media (max-width: 900px) {
 .channels { grid-template-columns: 1fr; }
-.channel { min-height: 140px; }
+.channel { padding: 24px; }
   }
   @media (max-width: 768px) {
 .contact-wrap { padding: 0 24px; }

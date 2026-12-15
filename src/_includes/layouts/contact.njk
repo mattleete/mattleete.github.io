@@ -29,9 +29,7 @@ scripts:
   <section class="channels">
     {%- for c in channels %}
     <a class="channel" href="{{ c.href }}"{% if c.external %} target="_blank" rel="noopener"{% endif %}>
-      <span class="channel-platform">{{ c.platform }}</span>
       <span class="channel-value">{{ c.label }} <span class="channel-arrow">{{ c.arrow }}</span></span>
-      <span class="channel-sub">{{ c.sub }}</span>
     </a>
     {%- endfor %}
   </section>

@@ -8,7 +8,7 @@ hero:
   intro: "I'm always happy to talk about product design, new opportunities, or an interesting problem. The fastest way to reach me is email — I read everything."
 email: "matt.c.leete@gmail.com"
 channels:
-  - { platform: "LinkedIn", label: "Connect on LinkedIn", arrow: "↗", sub: "Experience & recommendations", href: "https://www.linkedin.com/in/matthewleete/", external: true }
+  - { platform: "LinkedIn", label: "Connect on LinkedIn", arrow: "→", sub: "Experience & recommendations", href: "https://www.linkedin.com/in/matthewleete/", external: true }
   - { platform: "Curriculum Vitae", label: "View CV", arrow: "→", sub: "Full history & PDF download", href: "cv.html", external: false }
   - { platform: "Email", label: "Email me", arrow: "→", sub: "matt.c.leete@gmail.com", href: "mailto:matt.c.leete@gmail.com", external: false }
 availability: "I am currently based in Sydney, Australia"
