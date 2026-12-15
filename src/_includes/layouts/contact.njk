@@ -4,6 +4,9 @@ stylesheets:
   - assets/design-system.css
   - assets/contact.css
   - assets/wave.css
+scripts:
+  - assets/wave-outline.js
+  - assets/contact.js
 ---
 <div class="contact-wrap">
 
@@ -22,7 +25,7 @@ stylesheets:
 
   <div class="wave-divider" aria-hidden="true"></div>
 
-  <!-- CHANNELS: three vertical tiles -->
+  <!-- CHANNELS: three outlined cards (wavy border on hover, inverted when pressed) -->
   <section class="channels">
     {%- for c in channels %}
     <a class="channel" href="{{ c.href }}"{% if c.external %} target="_blank" rel="noopener"{% endif %}>

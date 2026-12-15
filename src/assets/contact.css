@@ -12,31 +12,51 @@ letter-spacing: -0.015em; color: var(--text-primary);
   }
   .contact-actions { margin-top: var(--space-4); }
 
-  /* Channels */
+  /* Channels: outlined cards in the style of the case-study tags, with a
+     bolder border. Square outline at rest, a rolling wave on hover
+     (contact.js), inverted while pressed. Matt, 16 Dec 2026. */
   .channels {
 display: grid; grid-template-columns: repeat(3, minmax(0, 1fr));
-gap: 1px; background: var(--border-default);
-border: 1px solid var(--border-default);
+gap: var(--space-3);
 margin: var(--space-5) 0 96px;
   }
   .channel {
-background: var(--bg); padding: 36px 32px;
-display: flex; flex-direction: column; gap: 8px;
-text-decoration: none; transition: background 0.2s;
-aspect-ratio: 5 / 6;
+position: relative;
+display: flex; flex-direction: column; gap: 6px;
+min-height: 180px; padding: 24px 28px;
+border: 2px solid var(--black);
+background: transparent; color: var(--black);
+text-decoration: none;
+transition: background 0.15s ease, color 0.15s ease, border-color 0.15s ease;
   }
-  .channel:hover { background: var(--surface-subtle); }
   .channel-platform {
 font-size: var(--size-micro); font-weight: 500; letter-spacing: 0.12em;
 text-transform: uppercase; color: var(--text-tertiary);
   }
   .channel-value {
 font-size: var(--size-h2); font-weight: 600; letter-spacing: -0.02em;
-color: var(--text-primary); margin-top: auto;
+color: inherit; margin-top: auto;
   }
   .channel-sub { font-size: var(--size-small); color: var(--text-secondary); }
-  .channel-arrow { color: var(--text-tertiary); transition: transform 0.2s, color 0.2s; display: inline-block; }
-  .channel:hover .channel-arrow { color: var(--text-primary); transform: translateX(2px); }
+  .channel-arrow { display: inline-block; transition: transform 0.2s; }
+  .channel-wave {
+position: absolute; inset: -6px;
+width: calc(100% + 12px); height: calc(100% + 12px);
+overflow: visible; pointer-events: none;
+opacity: 0; transition: opacity 0.2s ease;
+  }
+  .channel-wave path { fill: none; stroke: var(--black); stroke-width: 2; }
+  @media (hover: hover) and (pointer: fine) {
+.channel:hover { border-color: transparent; }
+.channel:hover .channel-wave { opacity: 1; }
+.channel:hover .channel-arrow { transform: translateX(2px); }
+  }
+  /* Pressed: inverted colours (and on keyboard focus, a clear outline). */
+  .channel:active { background: var(--black); color: var(--bg); border-color: var(--black); }
+  .channel:active .channel-platform,
+  .channel:active .channel-sub { color: var(--bg); }
+  .channel:active .channel-wave { opacity: 0; }
+  .channel:focus-visible { outline: 2px solid var(--accent); outline-offset: 4px; }
 
   .availability {
 margin-top: var(--space-4);
@@ -52,7 +72,7 @@ font-size: var(--size-body); color: var(--text-secondary);
 
   @media (max-width: 900px) {
 .channels { grid-template-columns: 1fr; }
-.channel { aspect-ratio: auto; min-height: 180px; }
+.channel { min-height: 140px; }
   }
   @media (max-width: 768px) {
 .contact-wrap { padding: 0 24px; }
