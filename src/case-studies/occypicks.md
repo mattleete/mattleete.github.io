@@ -4,7 +4,7 @@ subtitle: OccyPicks, a self-initiated side project. I designed the game, the
   product and the brand, built it as a live web app and ran it across the 2026
   FIFA World Cup.
 live_link:
-  label: Visit occypicks.com
+  label: Try the live prototype
   href: https://occypicks.com
 description: "Case study: self-initiated product, game and experience
   design for a season-long fantasy draft played by 23 friends across the 2026
