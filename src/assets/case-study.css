@@ -577,6 +577,8 @@
     text-transform: uppercase; text-decoration: none; border: none;
     white-space: nowrap;
   }
+  .cs-live-link { margin-top: 32px; }
+  .cs-live-link:hover { opacity: 0.88; }
   .btn-secondary {
     display: inline-flex; align-items: center; padding: 10px 22px;
     background: transparent; color: var(--black); border: 1px solid var(--grey-4);

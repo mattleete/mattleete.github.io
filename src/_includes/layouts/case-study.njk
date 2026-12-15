@@ -14,6 +14,9 @@ footerStyle: simple
     <div>
       <h1 class="cs-title">{{ title }}</h1>
       <p class="cs-subtitle">{{ subtitle }}</p>
+      {%- if live_link and live_link.href %}
+      <a class="btn-primary cs-live-link" href="{{ live_link.href }}" target="_blank" rel="noopener">{{ live_link.label or "View live site" }} ↗</a>
+      {%- endif %}
     </div>
     <div class="cs-meta-grid">
       {%- for m in meta %}

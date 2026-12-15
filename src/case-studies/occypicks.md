@@ -2,7 +2,10 @@
 title: Designing and running a World Cup fantasy game for 23 friends
 subtitle: OccyPicks, a self-initiated side project. I designed the game, the
   product and the brand, built it as a live web app and ran it across the 2026
-  FIFA World Cup. Live at occypicks.com.
+  FIFA World Cup.
+live_link:
+  label: Visit occypicks.com
+  href: https://occypicks.com
 description: "Case study: self-initiated product, game and experience
   design for a season-long fantasy draft played by 23 friends across the 2026
   FIFA World Cup."

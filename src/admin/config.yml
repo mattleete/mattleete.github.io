@@ -41,6 +41,7 @@ collections:
     fields:
       - { label: Title, name: title, widget: string, hint: "The big headline. Lead with the outcome or the tension." }
       - { label: Subtitle, name: subtitle, widget: text, hint: "One or two sentences under the title." }
+      - { label: Live link, name: live_link, widget: object, required: false, collapsed: true, hint: "Optional button under the subtitle, e.g. a live product.", fields: [ { label: Button text, name: label, widget: string, required: false }, { label: URL, name: href, widget: string, required: false } ] }
       - { label: Meta description, name: description, widget: text, hint: "What search engines and link previews show. ~150 characters." }
       - { label: Breadcrumb, name: breadcrumb, widget: string, default: "Work" , hint: "e.g. “Work → Higher Education” or “Fun → OccyPicks”" }
       - label: Details
