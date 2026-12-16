@@ -1,9 +1,7 @@
 <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 32 32">
-  <!-- Brand mark: white M on the one accent colour (#1a56ff).
-       The letterform is a stroked polyline, not text, so it renders
-       identically everywhere without depending on a webfont. -->
+  <!-- Brand mark: the site's signature wave, white on the one accent colour (#1a56ff).
+       Drawn as a path (no webfont) so it renders identically everywhere. -->
   <rect width="32" height="32" rx="7" fill="#1a56ff"/>
-  <polyline points="7,23 7,9.5 16,18.5 25,9.5 25,23"
-            fill="none" stroke="#ffffff" stroke-width="3.4"
-            stroke-linecap="round" stroke-linejoin="round"/>
+  <path d="M4.5,13 C8.25,13 8.25,19 12,19 S15.75,13 20,13 S23.75,19 27.5,19"
+        fill="none" stroke="#ffffff" stroke-width="4" stroke-linecap="round"/>
 </svg>
