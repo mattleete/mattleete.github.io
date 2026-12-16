@@ -33,7 +33,7 @@ stylesheets:
   <section class="about-section">
     <div class="about-section-head">
       <h2 class="about-section-title">{{ skills.title }}</h2>
-      <p class="about-section-note">{{ skills.note }}</p>
+      {%- if skills.note %}<p class="about-section-note">{{ skills.note }}</p>{% endif %}
     </div>
     {%- if skills.intro %}
     <p class="about-section-intro">{{ skills.intro }}</p>

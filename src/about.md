@@ -12,28 +12,24 @@ hero:
     - { label: "View CV", href: "cv.html", secondary: true }
 skills:
   title: "What I do"
-  note: "Design-led, with the research, strategy, and delivery skills to see work through to impact."
   cells:
     - category: "Design"
       items:
-        - "Product Design"
-        - "UX Design"
-        - "CX Design"
-        - "Interaction Design"
-        - "Prototyping"
-    - category: "Research & Strategy"
+        - "End-to-end product design"
+        - "Accessible and inclusive design"
+        - "Prototyping and usability testing"
+        - "Design-to-code prototyping with AI tools"
+    - category: "Research & strategy"
       items:
-        - "User Research"
-        - "Workshop Facilitation"
-        - "Insights & Synthesis"
-        - "Journey Mapping"
-        - "Digital & Experience Strategy"
-    - category: "Delivery & Business"
+        - "Qualitative and quantitative research"
+        - "Customer experience strategy"
+        - "Journey mapping and service design"
+        - "Workshop design and facilitation"
+    - category: "Leadership & delivery"
       items:
-        - "Project & Stakeholder Management"
-        - "Digital Transformation"
-        - "Strategic Planning"
-        - "Communication & Reporting"
+        - "Managing and mentoring designers"
+        - "Project and stakeholder management"
+        - "Working with developers within technical constraints"
 work:
   title: "Selected work"
   groups:
