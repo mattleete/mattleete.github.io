@@ -1,19 +1,50 @@
 ---
-title: "Designing an internal AI product people could trust"
-subtitle: "Product design and project management for an internally funded AI product at a global professional services firm, from a first version that missed to a funded full build."
-description: "Case study: resetting an executive-led AI product after its first round of testing, and designing the MVP around trust in the output. Password-protected."
-breadcrumb: "Work → AI product"
+title: Designing an internal AI product people could trust
+subtitle: Product design and project management for an internally funded AI
+  product at a global professional services firm, from a first version that
+  missed to a funded full build.
+description: "Case study: resetting an executive-led AI product after its first
+  round of testing, and designing the MVP around trust in the output.
+  Password-protected."
+breadcrumb: Work → AI product
 meta:
-  - { label: "My Role", value: "Product Designer & Project Manager" }
-  - { label: "Context", value: "Internally funded AI product\nProfessional services" }
-  - { label: "Timeline", value: "Two sprints · 2024" }
-  - { label: "Team", value: "Design team (which I managed)\nDevelopment team" }
-  - { label: "Deliverables", value: "Research and insights\nWireframes and prototypes\nTested MVP design" }
+  - label: My Role
+    value: Product Designer & Project Manager
+  - label: Context
+    value: >
+      Internally funded AI product built to accelerate common professional
+      services workflows. 
+  - label: Timeline
+    value: 16 Weeks
+  - label: Team
+    value: >-
+      I acted as the Senior Product Designer and Project Manager as part of team
+      below:
+
+
+      Design team [Associate director, senior product designer, junior product designer]
+
+      Development team [Lead solution architects, AI engineers etc]
+
+      Project manager 
+
+      Executive team / SteerCo
+  - label: Deliverables
+    value: |-
+      Defined business case
+      Research and insights
+      Wireframes and prototypes
+      Tested MVP design
+overview:
+  challenge: ""
+  approach: ""
+  outcome: ""
+hero_image: /images/ai-accelerator/hero.webp
+hero_caption: A detailed report with a passage highlighted and its source
+  excerpts open in the side panel, redrawn with dummy content
 gated: true
 draft: false
 next: super-fund
-hero_image: /images/ai-accelerator/hero.webp
-hero_caption: "A detailed report with a passage highlighted and its source excerpts open in the side panel, redrawn with dummy content"
 ---
 
 ## Context | An executive-led AI product, scoped before anyone tested it
