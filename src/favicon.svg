@@ -1,7 +1,9 @@
 <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 32 32">
-  <!-- Brand mark: the site's signature wave, white on the one accent colour (#1a56ff).
+  <!-- Brand mark: two full oscillations of the signature wave, which also read
+       as a stylised M. White on a black circle; the wave runs off both edges.
        Drawn as a path (no webfont) so it renders identically everywhere. -->
-  <rect width="32" height="32" rx="7" fill="#1a56ff"/>
-  <path d="M4.5,13 C8.25,13 8.25,19 12,19 S15.75,13 20,13 S23.75,19 27.5,19"
-        fill="none" stroke="#ffffff" stroke-width="4" stroke-linecap="round"/>
+  <clipPath id="c"><circle cx="16" cy="16" r="16"/></clipPath>
+  <circle cx="16" cy="16" r="16" fill="#0a0a0a"/>
+  <path clip-path="url(#c)" d="M-2,22 C1.60,22 3.40,10 7.00,10 C10.60,10 12.40,22 16.00,22 C19.60,22 21.40,10 25.00,10 C28.60,10 30.40,22 34.00,22"
+        fill="none" stroke="#ffffff" stroke-width="3.8" stroke-linecap="round" stroke-linejoin="round"/>
 </svg>
