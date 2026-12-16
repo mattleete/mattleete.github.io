@@ -37,9 +37,10 @@ work:
       items:
         - role: "Senior Product Designer & Project Manager"
           org_year: "KPMG Australia"
+          href: "portfolio-case-study-ai-accelerator.html"
           context: "An internal AI product, from a failed V1 to full build"
           desc: "Ran the full design process across two sprints, from research workshops through wireframes to user testing. When testing showed the executive-directed V1 didn't solve a real user problem, we redefined its scope with the people who would use it. Early research showed users didn't trust the AI's output, so I pitched a source-tracing feature to the executive sponsors. The MVP was identified as a global priority and moved to full build, with source tracing retained."
-        - role: "Senior Consultant"
+        - role: "Senior Consultant, AI"
           org_year: "KPMG business development"
           context: "AI workflows for market research and point-of-view decks"
           desc: "Designed and built two repeatable AI workflows, for a named client and for a whole sector, that research the market and build a three-slide CX point-of-view deck. Evidence is graded by source and causal claims are tested, and a person chooses one of three ranked arguments before the build. Cut a few days of work per client to a draft in five minutes and a client-ready version in a few hours."
@@ -51,6 +52,7 @@ work:
       items:
         - role: "Senior Experience Designer"
           org_year: "A major superannuation fund"
+          href: "portfolio-case-study-super-fund.html"
           context: "CX framework and journey mapping for a fund with around $100B under management"
           desc: "Led the CX team and facilitated discovery and ideation workshops with up to 20 stakeholders. Built current and future state journey maps with client SMEs, then translated the member experience vision into a CX framework, design concepts and Figma prototypes. The framework is still a key guide for the fund's design work, and chosen concepts were prioritised in its product roadmap."
         - role: "UX Designer"
@@ -73,6 +75,7 @@ work:
       items:
         - role: "Founder & Product Designer"
           org_year: "Spix App · 2020–2022"
+          href: "portfolio-case-study-spix.html"
           context: "An accessibility product for videogamers with impaired speech"
           desc: "Ran research, testing and co-design workshops with people with impaired speech, autistic people and children with a range of access needs. Designed the flows, information architecture and UI in Figma against WCAG. Won 1st place and $10,000 in the Remarkable accessible design contest, and a place in a product accelerator with $70,000 in funding."
         - role: "Design Researcher & Studio Mentor"

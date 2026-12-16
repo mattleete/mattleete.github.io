@@ -70,6 +70,9 @@ stylesheets:
         <div>
           <div class="work-context">{{ item.context }}</div>
           <p class="work-desc">{{ item.desc }}</p>
+          {%- if item.href %}
+          <a class="work-link" href="{{ item.href }}">Read case study <span aria-hidden="true">→</span></a>
+          {%- endif %}
         </div>
       </div>
       {%- endfor %}
