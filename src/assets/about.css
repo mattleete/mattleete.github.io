@@ -22,6 +22,14 @@ text-transform: uppercase; color: var(--text-tertiary); margin-bottom: 24px;
 font-size: 28px; font-weight: 400; line-height: 1.4;
 letter-spacing: -0.015em; color: var(--text-primary); margin-bottom: var(--space-4);
   }
+  .about-lead {
+font-size: 32px; font-weight: 500; line-height: 1.25;
+letter-spacing: -0.02em; color: var(--text-primary); margin-bottom: var(--space-3);
+  }
+  .about-intro--sub {
+font-size: var(--size-h3); line-height: 1.6; letter-spacing: 0;
+color: var(--text-secondary);
+  }
   .about-actions { display: flex; gap: 12px; flex-wrap: wrap; }
 
   /* Section scaffold */
@@ -107,6 +115,8 @@ margin: 48px 0 8px;
 .about-wrap { padding: 0 24px; }
 .about-hero { padding: 56px 0 40px; }
 .about-intro { font-size: 22px; }
+.about-lead { font-size: 24px; }
+.about-intro--sub { font-size: var(--size-body); }
 .about-section { padding: 48px 0; }
 .about-section-title { font-size: 28px; }
 .about-section-head { flex-direction: column; }

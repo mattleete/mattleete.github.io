@@ -81,7 +81,8 @@ collections:
             widget: object
             fields:
               - { label: Eyebrow, name: eyebrow, widget: string }
-              - { label: Intro, name: intro, widget: text, hint: "The paragraph beside the portrait." }
+              - { label: Lead line, name: lead, widget: text, required: false, hint: "The big opening line beside the portrait." }
+              - { label: Intro, name: intro, widget: text, hint: "The paragraph under the lead line." }
               - label: Buttons
                 name: actions
                 widget: list

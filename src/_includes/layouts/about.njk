@@ -13,7 +13,12 @@ stylesheets:
     <div class="about-hero-text">
       <h1 class="visually-hidden">About Matt Leete</h1>
       <div class="about-eyebrow">{{ hero.eyebrow }}</div>
+      {%- if hero.lead %}
+      <p class="about-lead">{{ hero.lead }}</p>
+      <p class="about-intro about-intro--sub">{{ hero.intro }}</p>
+      {%- else %}
       <p class="about-intro">{{ hero.intro }}</p>
+      {%- endif %}
       <div class="about-actions">
         {%- for a in hero.actions %}
         <a class="btn{{ ' btn-secondary' if a.secondary }}" href="{{ a.href }}">{{ a.label }}</a>

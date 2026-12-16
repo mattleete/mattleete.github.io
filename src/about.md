@@ -5,13 +5,13 @@ title: "About"
 description: "Matt Leete is a human-centred product designer based in Sydney, working across design, technology, and research — from digital strategy to detailed product design."
 hero:
   eyebrow: "About"
+  lead: "I'm a product designer for complex, regulated environments. I design fast, efficient tools for expert users, and joyful, intuitive experiences for customers."
   intro: "A human-centred designer based in Sydney, with an interdisciplinary background spanning design, technology, and research. I move fluidly across a project — from digital strategy through to detailed product design."
   actions:
     - { label: "Get in touch", href: "portfolio-contact.html", secondary: false }
     - { label: "View CV", href: "cv.html", secondary: true }
 skills:
   title: "What I do"
-  intro: "I design products and experiences for complex, regulated environments, so people can work through demanding workflows confidently and efficiently."
   note: "Design-led, with the research, strategy, and delivery skills to see work through to impact."
   cells:
     - category: "Design"
