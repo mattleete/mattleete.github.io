@@ -26,9 +26,9 @@ meta:
       Current and future state journey maps
       Design concepts, example CX implementation and Figma prototypes
 overview:
-  challenge: " "
-  approach: " "
-  outcome: " "
+  challenge: ""
+  approach: ""
+  outcome: ""
 gated: true
 draft: false
 next: spix
