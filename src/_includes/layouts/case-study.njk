@@ -72,8 +72,8 @@ footerStyle: simple
 
 <div class="cs-content">
 
-  {# ── Overview strip ───────────────────────────────────────────────── #}
-  {%- if overview %}
+  {# ── Overview strip (left out when all three fields are empty) ─────── #}
+  {%- if overview and (overview.challenge or overview.approach or overview.outcome) %}
   <div class="cs-overview-wrap">
     <div class="cs-overview">
       <div class="overview-cell">

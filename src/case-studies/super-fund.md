@@ -1,7 +1,7 @@
 ---
 title: Giving young super members a reason to stay
 subtitle: Member experience strategy, a CX framework and example mobile app
-  implimentation for a large Australian industry superannuation fund.
+  implementation for a large Australian industry superannuation fund.
 description: "Case study: a member experience framework and product concepts to
   keep young members engaged with a large Australian super fund.
   Password-protected."
@@ -80,7 +80,7 @@ I facilitated workshops with up to 20 of the fund's stakeholders, so their teams
 </button>
 <div class="cs-image-caption">The full framework, with the fund's name and branding removed. Click to open it, then click again to zoom in.</div>
 
-## Result | A comprehensive and validated CX framework with implementation examples, and followup client engagements
+## Result | A comprehensive and validated CX framework with implementation examples, and follow-up client engagements
 
 We tested and validated example concepts with members from the at-risk segment, one for each journey:
 
